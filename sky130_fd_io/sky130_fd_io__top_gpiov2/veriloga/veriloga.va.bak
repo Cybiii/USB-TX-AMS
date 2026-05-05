@@ -1,0 +1,46 @@
+`include "constants.vams"
+`include "disciplines.vams"
+
+module sky130_fd_io__top_gpiov2 (
+  inout  electrical PAD,
+  input  electrical OUT,
+  input  electrical OE_N,
+  output electrical IN,
+  output electrical IN_H,
+  inout  electrical VCCD,
+  inout  electrical VSSD,
+  inout  electrical VDDIO,
+  inout  electrical VDDIO_Q,
+  inout  electrical VSSIO,
+  inout  electrical VSSIO_Q,
+  inout  electrical VCCHIB,
+  inout  electrical VDDA,
+  inout  electrical VSSA,
+  inout  electrical VSWITCH,
+  input  electrical DM0,
+  input  electrical DM1,
+  input  electrical DM2,
+  input  electrical HLD_H_N,
+  input  electrical INP_DIS,
+  input  electrical SLOW,
+  input  electrical ENABLE_H,
+  input  electrical ENABLE_VDDIO,
+  input  electrical ENABLE_INP_H,
+  inout  electrical AMUXBUS_A,
+  inout  electrical AMUXBUS_B,
+  input  electrical ANALOG_EN,
+  input  electrical ANALOG_POL,
+  input  electrical ANALOG_SEL,
+  input  electrical ENABLE_VDDA_H,
+  input  electrical ENABLE_VSWITCH_H,
+  input  electrical HLD_OVR,
+  input  electrical IB_MODE_SEL,
+  inout  electrical PAD_A_ESD_0_H,
+  inout  electrical PAD_A_ESD_1_H,
+  inout  electrical PAD_A_NOESD_H,
+  output electrical TIE_HI_ESD,
+  output electrical TIE_LO_ESD,
+  input  electrical VTRIP_SEL
+);
+
+endmodule

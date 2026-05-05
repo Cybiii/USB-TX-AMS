@@ -1,0 +1,65 @@
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: virtuoso version 6.1.8-64b 01/30/2024 20:11 (cpgbld02) $
+          : sub-version  IC6.1.8-64b.500.35 
+Started at: 04-May-2026  20:07:46
+User Name : cs199-akc
+Host Name : eda-1.EECS.Berkeley.EDU
+Directory : /scratch/cs199-akc/virtuoso
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+INFO (XSTRM-217): Reading the layer map file, /home/ff/eecs251b/sky130/sky130_cds/sky130_release_0.0.1/libs/sky130_fd_pr_main/sky130_fd_pr_main.layermap
+INFO (XSTRM-162): You have not used the '-viaMap' option. If the OpenAccess design has native oaVia instances, use the '-viaMap' option for preserving oaVia instances in a XStream Out - XStream In round trip. Using the '-viaMap' option improves performance and VM usage of applications using the Streamed-In design.
+
+Summary of Options :
+library                                 usb2_lib
+strmFile                                hs_inv_cell_flatten_3.gds
+topCell                                 hs_inv_cell_flatten
+view                                    layout
+logFile                                 strmOut.log
+layerMap                                /home/ff/eecs251b/sky130/sky130_cds/sky130_release_0.0.1/libs/sky130_fd_pr_main/sky130_fd_pr_main.layermap
+case                                    Preserve
+convertDot                              node
+virtualMemory
+
+INFO (XSTRM-223): 1. Translating stdVia sky130_fd_pr_main/L1M1_C/layout as STRUCTURE L1M1_C_CDNS_777950466220.
+INFO (XSTRM-223): 2. Translating stdVia sky130_fd_pr_main/L1M1_C/layout as STRUCTURE L1M1_C_CDNS_777950466221.
+INFO (XSTRM-223): 3. Translating stdVia sky130_fd_pr_main/L1M1_C/layout as STRUCTURE L1M1_C_CDNS_777950466222.
+INFO (XSTRM-223): 4. Translating stdVia sky130_fd_pr_main/L1M1_C/layout as STRUCTURE L1M1_C_CDNS_777950466223.
+INFO (XSTRM-223): 5. Translating stdVia sky130_fd_pr_main/L1M1_C/layout as STRUCTURE L1M1_C_CDNS_777950466224.
+INFO (XSTRM-223): 6. Translating stdVia sky130_fd_pr_main/M1M2_C/layout as STRUCTURE M1M2_C_CDNS_777950466225.
+INFO (XSTRM-223): 7. Translating stdVia sky130_fd_pr_main/L1M1_C/layout as STRUCTURE L1M1_C_CDNS_777950466226.
+INFO (XSTRM-223): 8. Translating stdVia sky130_fd_pr_main/L1M1_C/layout as STRUCTURE L1M1_C_CDNS_777950466227.
+INFO (XSTRM-223): 9. Translating cellView sky130_fd_pr_main/polyConn/layout as STRUCTURE polyConn_CDNS_777950466220.
+INFO (XSTRM-223): 10. Translating cellView usb2_lib/hs_inv_cell_flatten/layout as STRUCTURE hs_inv_cell_flatten.
+INFO (XSTRM-180): You have not used the '-objectMap' option. The design has instance(s) of at least one of following OpenAccess objects: oaBlockage, oaBoundary, oaRow, and oaMarker. Any information about these objects will not be translated into the generated stream file. Use the '-objectMap' option to translate/preserve these objects using XStream.
+
+Summary of Objects Translated:
+	Scalar Instances:                       1
+	Array Instances:                        0
+	Polygons:                               0
+	Paths:                                  0
+	Rectangles:                             27575
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             0
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Standard Vias                           202
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               1096
+	Text:                                   0
+	TextDisplay:                            0
+	Cells:                                  10
+
+Elapsed Time: 0.3s   User Time: 0.0s   CPU Time: 0.0s   Peak VM: 0KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '0' warning(s) found.

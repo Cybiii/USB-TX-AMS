@@ -1,0 +1,6 @@
+report_summary -drc "hs_inv_cell.sum" -replace;
+max_results -drc 1000;
+results_db -drc "/scratch/cs199-akc/virtuoso/pegasus_drc/hs_inv_cell.drc_errors.ascii" -ascii;
+abort_on_layout_error yes;
+layout_format gdsii;
+layout_path "/scratch/cs199-akc/virtuoso/pegasus_drc/hs_inv_cell.gds.gz";

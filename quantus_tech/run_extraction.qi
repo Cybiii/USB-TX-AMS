@@ -1,0 +1,6 @@
+process_technology -technology_name sky130 \
+                   -technology_library_file /scratch/cs199-akc/virtuoso/quantus_tech/techlib.defs
+
+output_db -type dspf
+
+extract -type rc_coupled

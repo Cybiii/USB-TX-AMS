@@ -1,0 +1,5 @@
+INCLUDE /home/ff/eecs251b/sky130_virtuoso/cds.lib
+DEFINE analogLib /share/instsww/cadence/IC615.151/tools.lnx86/dfII/etc/cdslib/artist/analogLib
+DEFINE basic     /share/instsww/cadence/IC615.151/tools.lnx86/dfII/etc/cdslib/basic
+DEFINE usb2_lib  /scratch/cs199-akc/virtuoso/usb2_lib
+DEFINE sky130_fd_io /scratch/cs199-akc/virtuoso/sky130_fd_io

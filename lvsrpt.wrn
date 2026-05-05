@@ -1,0 +1,19 @@
+Assura Errors & Warnings Search (PLEASE CAREFULLY REVIEW THESE MESSAGES)
+================================================================================
+WARNINGS & ERRORS found in Assura NVN Run Log file
+--------------------------------------------------------------------------------
+ ERROR (AVLVSNN-10091) : 'sky130_fd_io__top_power_hvc_wpadv2' cell requested to blackbox could not be netlisted as no pin information is available.
+	Check blackBoxPinInfo settings for the cell.
+*ERROR* cell 'sky130_fd_io__top_power_hvc_wpadv2' is not defined.
+ ERROR (AVLVSNN-10091) : 'sky130_fd_io__top_power_lvc_wpad' cell requested to blackbox could not be netlisted as no pin information is available.
+	Check blackBoxPinInfo settings for the cell.
+*ERROR* cell 'sky130_fd_io__top_power_lvc_wpad' is not defined.
+ ERROR (AVLVSNN-10091) : 'sky130_fd_io__top_ground_lvc_wpad' cell requested to blackbox could not be netlisted as no pin information is available.
+	Check blackBoxPinInfo settings for the cell.
+*ERROR* cell 'sky130_fd_io__top_ground_lvc_wpad' is not defined.
+ ERROR (AVLVSNN-10091) : 'sky130_fd_io__top_ground_hvc_wpad' cell requested to blackbox could not be netlisted as no pin information is available.
+	Check blackBoxPinInfo settings for the cell.
+*ERROR* cell 'sky130_fd_io__top_ground_hvc_wpad' is not defined.
+ ERROR (AVLVSNN-10091) : 'sky130_fd_io__top_gpiov2' cell requested to blackbox could not be netlisted as no pin information is available.
+	Check blackBoxPinInfo settings for the cell.
+*ERROR* cell 'sky130_fd_io__top_gpiov2' is not defined.

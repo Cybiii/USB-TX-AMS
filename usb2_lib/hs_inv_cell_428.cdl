@@ -1,0 +1,40 @@
+*******************************************************************
+* CDL Produced by pegasusBuildNetlist on Tue Apr 28 15:11:22 2026 *
+*******************************************************************
+
+
+
+* File content...
+
+
+***********************************************************
+* CDL produced by pvsBuildNetlist on Apr 28 15:11:26 2026 *
+***********************************************************
+
+
+*pvsViewList = auLvs schematic
+*pvsStopList = ("auLvs")
+*pvsSimName  = auLvs
+
+
+
+*.EXPAND_ON_M_FACTOR
+*.MEGA
+
+*.GLOBAL
++  vdd!
++  gnd!
+
+
+
+
+* IGNORE_DUP_WARN
+.subckt hs_inv_cell_428 EN IN
+*PVSCELL netlisted from usb2_lib hs_inv_cell schematic
+*.generic no
+.ends hs_inv_cell_428
+
+
+***********************************************************
+*             Completed at Apr 28 15:11:26 2026           *
+***********************************************************

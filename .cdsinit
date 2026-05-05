@@ -1,0 +1,1 @@
+load(prependInstallPath("tools/dfII/etc/context/animatedPauseIcon.cxt"))

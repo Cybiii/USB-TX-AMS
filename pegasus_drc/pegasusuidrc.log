@@ -1,0 +1,21 @@
+/bin/sh: ml: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `ml'
+/bin/sh: module: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `module'
+/bin/sh: scl: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `scl'
+/bin/sh: switchml: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `switchml'
+/bin/sh: which: line 1: syntax error: unexpected end of file
+/bin/sh: error importing function definition for `which'
+pegasusvirt:   ERROR: Unrecognized platform.
+pegasusvirt:          Make sure that your current host architecture and OS are
+pegasusvirt:          supported by Cadence for the application: pegasusvirt.
+pegasusvirt:          If you contact your Cadence representative, please provide the
+pegasusvirt:          following information:
+pegasusvirt:              - cds_plat returned:
+pegasusvirt:                  /bin/sh: ml: line 1: syntax error: unexpected end of file /bin/sh: error importing function definition for `ml' /bin/sh: module: line 1: syntax error: unexpected end of file /bin/sh: error importing function definition for `module' /bin/sh: scl: line 1: syntax error: unexpected end of file /bin/sh: error importing function definition for `scl' /bin/sh: switchml: line 1: syntax error: unexpected end of file /bin/sh: error importing function definition for `switchml' /bin/sh: which: line 1: syntax error: unexpected end of file /bin/sh: error importing function definition for `which' lnx86
+pegasusvirt:              - on platform: Linux eda-1.EECS.Berkeley.EDU 4.18.0-553.117.1.el8_10.x86_64 #1 SMP Fri Mar 27 18:49:45 EDT 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+
+Info: Errors file '/scratch/cs199-akc/virtuoso/pegasus_drc/hs_inv_cell.drc_errors.ascii' doesn't exist.

@@ -1,0 +1,94 @@
+ahdlcmicompile: Compiling ahdlcmi in ./fs_tx_tb.ahdlSimDB//acf72522bc128ef094c06b5e02d3f094.sky130_fd_io__top_gpiov2.ahdlcmi/Linux-64/ for Linux-64 with optimize using gcc on Wed Apr 29 04:08:47 PDT 2026 [5.0]
+ahdlcmicompile: Generating makefile
+PATH:  /share/instsww/cadence/SPECTRE231/bin:/share/instsww/cadence/SPECTRE231/tools/bin/64bit:/share/instsww/cadence/SPECTRE231/tools/bin:/scratch/cs199-akc/chipyard-Cybiii/software/firemarshal:/scratch/cs199-akc/chipyard-Cybiii/.conda-env/riscv-tools/bin:/share/instsww/synopsys-new/verdi/T-2022.06-SP2/bin:/share/instsww/synopsys-new/vcs/T-2022.06-SP2-9/bin:/home/aa/users/cs199-akc/.cursor-server/bin/linux-x64/e9ee1339915a927dfb2df4a836dd9c8337e17cc0/bin/remote-cli:/scratch/cs199-akc/chipyard-Cybiii/software/firemarshal:/scratch/cs199-akc/chipyard-Cybiii/.conda-env/riscv-tools/bin:/share/instsww/synopsys-new/verdi/T-2022.06-SP2/bin:/share/instsww/synopsys-new/vcs/T-2022.06-SP2-9/bin:/home/aa/users/cs199-akc/.cursor-server/bin/linux-x64/e9ee1339915a927dfb2df4a836dd9c8337e17cc0/bin/remote-cli:/scratch/cs199-akc/chipyard-Cybiii/software/firemarshal:/scratch/cs199-akc/chipyard-Cybiii/.conda-env/riscv-tools/bin:/share/instsww/synopsys-new/verdi/T-2022.06-SP2/bin:/share/instsww/synopsys-new/vcs/T-2022.06-SP2-9/bin:/usr/share/Modules/bin:/scratch/cs199-akc/chipyard-Cybiii/software/firemarshal:/scratch/cs199-akc/chipyard-Cybiii/.conda-env/riscv-tools/bin:/scratch/cs199-akc/chipyard-Cybiii/.conda-env/bin:/scratch/cs199-akc/conda/condabin:/share/instsww/synopsys-new/verdi/T-2022.06-SP2/bin:/share/instsww/synopsys-new/vcs/T-2022.06-SP2-9/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/share/b/grading/bin:/share/b/grading/sbin:/share/b/runas/x86_64:/share/b/bin:/home/ff/eecs251b/tools/install/bin:/share/b/grading/bin:/share/b/grading/sbin:/share/b/runas/x86_64:/share/b/bin:/share/b/grading/bin:/share/b/grading/sbin:/share/b/runas/x86_64:/share/b/bin:/home/ff/eecs251b/tools/install/bin:/share/b/grading/bin:/share/b/grading/sbin:/share/b/runas/x86_64:/share/b/bin:/share/b/grading/bin:/share/b/grading/sbin:/share/b/runas/x86_64:/share/b/bin:/home/ff/eecs251b/tools/install/bin:/share/b/grading/bin:/share/b/grading/sbin:/share/b/runas/x86_64:/share/b/bin:/home/ff/eecs251b/tools/install/bin:/bin
+LD_LIBRARY_PATH:  /share/instsww/cadence/SPECTRE231/tools/TPtools/libstdc++6/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/TPtools/cuda/lib64:/share/instsww/cadence/SPECTRE231/tools/giganta/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/mdl/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/mmsim/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/hdf/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/python/64bit/lib:/share/instsww/cadence/SPECTRE231/tools/inca/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/awrmwo/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/spectre/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/dfII/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/TPtools/zlib/lib64:/share/instsww/cadence/SPECTRE231/tools/TPtools/grpc/lib:/share/instsww/cadence/SPECTRE231/tools/TPtools/grpc/lib64:/share/instsww/cadence/SPECTRE231/tools/fmc/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/lib/64bit:/share/instsww/cadence/SPECTRE231/tools/lib:/share/instsww/cadence/SPECTRE231/tools/lib/64bit/RHEL/RHEL8:/scratch/cs199-akc/chipyard-Cybiii/.conda-env/riscv-tools/lib
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/bin/gnumake -j1 -f GNUmakefile
+Cleaning ./obj/optimize/5.0
+rm -f -rf ./obj/optimize/5.0
+Compiling C file sky130_fd_io__top_gpiov2_func.c (optimize)
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /share/instsww/cadence/SPECTRE231/tools.lnx86/cdsgcc/gcc/9.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include -c sky130_fd_io__top_gpiov2_func.c -o obj/optimize/5.0/sky130_fd_io__top_gpiov2_func.o || rm -f -f obj/optimize/5.0/sky130_fd_io__top_gpiov2_func.o
+rm -f -rf sky130_fd_io__top_gpiov2_func.c
+Compiling C file sky130_fd_io__top_gpiov2_DcFuncDerLoad.c (optimize)
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /share/instsww/cadence/SPECTRE231/tools.lnx86/cdsgcc/gcc/9.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include -c sky130_fd_io__top_gpiov2_DcFuncDerLoad.c -o obj/optimize/5.0/sky130_fd_io__top_gpiov2_DcFuncDerLoad.o || rm -f -f obj/optimize/5.0/sky130_fd_io__top_gpiov2_DcFuncDerLoad.o
+rm -f -rf sky130_fd_io__top_gpiov2_DcFuncDerLoad.c
+Compiling C file sky130_fd_io__top_gpiov2_DcFuncLoad.c (optimize)
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /share/instsww/cadence/SPECTRE231/tools.lnx86/cdsgcc/gcc/9.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include -c sky130_fd_io__top_gpiov2_DcFuncLoad.c -o obj/optimize/5.0/sky130_fd_io__top_gpiov2_DcFuncLoad.o || rm -f -f obj/optimize/5.0/sky130_fd_io__top_gpiov2_DcFuncLoad.o
+rm -f -rf sky130_fd_io__top_gpiov2_DcFuncLoad.c
+Compiling C file sky130_fd_io__top_gpiov2_TranFuncDerLoad.c (optimize)
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /share/instsww/cadence/SPECTRE231/tools.lnx86/cdsgcc/gcc/9.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include -c sky130_fd_io__top_gpiov2_TranFuncDerLoad.c -o obj/optimize/5.0/sky130_fd_io__top_gpiov2_TranFuncDerLoad.o || rm -f -f obj/optimize/5.0/sky130_fd_io__top_gpiov2_TranFuncDerLoad.o
+rm -f -rf sky130_fd_io__top_gpiov2_TranFuncDerLoad.c
+Compiling C file sky130_fd_io__top_gpiov2_TranFuncLoad.c (optimize)
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /share/instsww/cadence/SPECTRE231/tools.lnx86/cdsgcc/gcc/9.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include -c sky130_fd_io__top_gpiov2_TranFuncLoad.c -o obj/optimize/5.0/sky130_fd_io__top_gpiov2_TranFuncLoad.o || rm -f -f obj/optimize/5.0/sky130_fd_io__top_gpiov2_TranFuncLoad.o
+rm -f -rf sky130_fd_io__top_gpiov2_TranFuncLoad.c
+Compiling C file sky130_fd_io__top_gpiov2_OpPointCalc.c (optimize)
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /share/instsww/cadence/SPECTRE231/tools.lnx86/cdsgcc/gcc/9.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include -c sky130_fd_io__top_gpiov2_OpPointCalc.c -o obj/optimize/5.0/sky130_fd_io__top_gpiov2_OpPointCalc.o || rm -f -f obj/optimize/5.0/sky130_fd_io__top_gpiov2_OpPointCalc.o
+rm -f -rf sky130_fd_io__top_gpiov2_OpPointCalc.c
+Compiling C file sky130_fd_io__top_gpiov2_cmi_c.c (optimize)
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/bin/64bit/ahdlcc 0 /share/instsww/cadence/SPECTRE231/tools.lnx86/cdsgcc/gcc/9.3/bin/gcc  -ffast-math  -fno-unsafe-math-optimizations -Wno-error=int-conversion -O3 -m64 -DSYSV -DSVR4 -D_REENTRANT -fPIC   -DconfigSPECTRE -I. -I/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include -I/share/instsww/cadence/SPECTRE231/tools.lnx86/cmi/include -c sky130_fd_io__top_gpiov2_cmi_c.c -o obj/optimize/5.0/sky130_fd_io__top_gpiov2_cmi_c.o || rm -f -f obj/optimize/5.0/sky130_fd_io__top_gpiov2_cmi_c.o
+<stdin>: In function 'sky130_fd_io__top_gpiov2_pPrintDescription':
+<stdin>:730:3: warning: implicit declaration of function 'msgWrite' [-Wimplicit-function-declaration]
+<stdin>:732:67: warning: implicit declaration of function 'devGetRFinFreqDomain' [-Wimplicit-function-declaration]
+<stdin>: In function 'sky130_fd_io__top_gpiov2_pGetInstanceParams':
+<stdin>:961:41: warning: implicit declaration of function 'devGetInstKnotStatus'; did you mean 'devGetInstState'? [-Wimplicit-function-declaration]
+<stdin>: In function 'sky130_fd_io__top_gpiov2_pDC_Load':
+<stdin>:1246:41: warning: passing argument 1 of 'aslDevFillZeorDiagonalElemet' makes pointer from integer without a cast [-Wint-conversion]
+In file included from <stdin>:24:
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:2884:63: note: expected 'void *' but argument is of type 'long int'
+ 2884 | ASL_FUNC_DECL_START extern void aslDevFillZeorDiagonalElemet( void *, int, unsigned int, struct ahdlFuncModeParam * );
+      |                                                               ^~~~~~
+<stdin>: In function 'sky130_fd_io__top_gpiov2_pCompare':
+<stdin>:1879:3: warning: implicit declaration of function 'spReplaceMatrixPointer'; did you mean 'aslDevLaplaceGetMatrixPointer'? [-Wimplicit-function-declaration]
+<stdin>:1886:37: warning: assignment to 'long int' from 'long int *' makes integer from pointer without a cast [-Wint-conversion]
+<stdin>:1887:23: warning: passing argument 1 of 'memcpy' makes pointer from integer without a cast [-Wint-conversion]
+In file included from /share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include/ahdlPiCmi.h:5,
+                 from /share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:80,
+                 from <stdin>:24:
+/usr/include/string.h:43:14: note: expected 'void * restrict' but argument is of type 'long int'
+   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,
+      |              ^~~~~~
+<stdin>:1887:58: warning: passing argument 2 of 'memcpy' makes pointer from integer without a cast [-Wint-conversion]
+In file included from /share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include/ahdlPiCmi.h:5,
+                 from /share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:80,
+                 from <stdin>:24:
+/usr/include/string.h:43:14: note: expected 'const void * restrict' but argument is of type 'long int'
+   43 | extern void *memcpy (void *__restrict __dest, const void *__restrict __src,
+      |              ^~~~~~
+<stdin>:1889:37: warning: assignment to 'long int' from 'void *' makes integer from pointer without a cast [-Wint-conversion]
+<stdin>: In function 'sky130_fd_io__top_gpiov2_pGetMatrixPointers':
+<stdin>:2057:34: warning: assignment to 'long int' from 'void *' makes integer from pointer without a cast [-Wint-conversion]
+<stdin>:2059:38: warning: assignment to 'long int' from 'void *' makes integer from pointer without a cast [-Wint-conversion]
+<stdin>: In function 'sky130_fd_io__top_gpiov2_pAnalTranLoad':
+<stdin>:3014:42: warning: passing argument 1 of 'aslDevFillZeorDiagonalElemet' makes pointer from integer without a cast [-Wint-conversion]
+In file included from <stdin>:24:
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:2884:63: note: expected 'void *' but argument is of type 'long int'
+ 2884 | ASL_FUNC_DECL_START extern void aslDevFillZeorDiagonalElemet( void *, int, unsigned int, struct ahdlFuncModeParam * );
+      |                                                               ^~~~~~
+<stdin>:3016:39: warning: passing argument 1 of 'aslDevFillZeroDiagQuartet' makes pointer from integer without a cast [-Wint-conversion]
+In file included from <stdin>:24:
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:2886:60: note: expected 'void *' but argument is of type 'long int'
+ 2886 | ASL_FUNC_DECL_START extern void aslDevFillZeroDiagQuartet( void *, int, unsigned int, struct ahdlFuncModeParam * );
+      |                                                            ^~~~~~
+<stdin>: In function 'sky130_fd_io__top_gpiov2_pSaveRestart':
+<stdin>:3286:4: warning: implicit declaration of function 'pklAccessDouble' [-Wimplicit-function-declaration]
+<stdin>:3287:29: warning: passing argument 2 of 'aslDevAvarSR' from incompatible pointer type [-Wincompatible-pointer-types]
+In file included from <stdin>:24:
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:1230:58: note: expected 'struct ahdlAnalogVar *' but argument is of type 'char *'
+ 1230 | ASL_FUNC_DECL_START extern PklError_e aslDevAvarSR( int, struct ahdlAnalogVar *, char *, char *, char *, PklJar_t * );
+      |                                                          ^~~~~~~~~~~~~~~~~~~~~~
+<stdin>: In function 'sky130_fd_io__top_gpiov2_pSaveRestartInst':
+<stdin>:3361:27: warning: passing argument 2 of 'aslDevAvarSR' from incompatible pointer type [-Wincompatible-pointer-types]
+In file included from <stdin>:24:
+/share/instsww/cadence/SPECTRE231/tools.lnx86/spectre/ahdlcmi/include/ahdlDevLibGlobal.h:1230:58: note: expected 'struct ahdlAnalogVar *' but argument is of type 'char *'
+ 1230 | ASL_FUNC_DECL_START extern PklError_e aslDevAvarSR( int, struct ahdlAnalogVar *, char *, char *, char *, PklJar_t * );
+      |                                                          ^~~~~~~~~~~~~~~~~~~~~~
+<stdin>: In function 'ahdlsky130_fd_io__top_gpiov2DescInstall':
+<stdin>:3539:2: warning: implicit declaration of function 'descSetDeviceType'; did you mean 'descSetType'? [-Wimplicit-function-declaration]
+<stdin>:3541:2: warning: implicit declaration of function 'descSetSetContrInfoPtr' [-Wimplicit-function-declaration]
+<stdin>:3549:2: warning: implicit declaration of function 'descSetCopySignals'; did you mean 'descSetMapSignals'? [-Wimplicit-function-declaration]
+<stdin>:3579:2: warning: implicit declaration of function 'descSetPrintDescription' [-Wimplicit-function-declaration]
+<stdin>:3581:2: warning: implicit declaration of function 'descSetVATermInfo'; did you mean 'descSetGetInfo'? [-Wimplicit-function-declaration]
+<stdin>:3582:2: warning: implicit declaration of function 'descSetGetNodeNamesForBranch' [-Wimplicit-function-declaration]
+<stdin>:3583:2: warning: implicit declaration of function 'descSetGetLinearityFactor' [-Wimplicit-function-declaration]
+rm -f -rf sky130_fd_io__top_gpiov2_cmi_c.c
+/share/instsww/cadence/SPECTRE231/tools.lnx86/cdsgcc/gcc/9.3/bin/gcc -shared -O3 -m64 -fPIC -o obj/optimize/5.0/libahdlcmi_sky130_fd_io__top_gpiov2.so ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_func.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_DcFuncDerLoad.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_DcFuncLoad.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_TranFuncDerLoad.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_TranFuncLoad.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_OpPointCalc.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_cmi_c.o  -Wl,-rpath,/usr/lib -Wl,-rpath,/lib -lm -s 
+rm -f -f ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_func.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_DcFuncDerLoad.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_DcFuncLoad.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_TranFuncDerLoad.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_TranFuncLoad.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_OpPointCalc.o ./obj/optimize/5.0/sky130_fd_io__top_gpiov2_cmi_c.o 

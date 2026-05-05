@@ -1,0 +1,33 @@
+
+
+***********************************************************
+* CDL produced by pvsBuildNetlist on Apr 28 16:28:22 2026 *
+***********************************************************
+
+
+*pvsViewList = auLvs schematic
+*pvsStopList = ("auLvs")
+*pvsSimName  = auLvs
+
+
+
+*.EXPAND_ON_M_FACTOR
+*.MEGA
+
+*.GLOBAL
++  vdd!
++  gnd!
+
+
+
+
+* IGNORE_DUP_WARN
+.subckt hs_inv_cell EN IN OUT
+*PVSCELL netlisted from usb2_lib hs_inv_cell schematic
+*.generic no
+.ends hs_inv_cell
+
+
+***********************************************************
+*             Completed at Apr 28 16:28:22 2026           *
+***********************************************************

@@ -1,0 +1,19 @@
+
+INFO:    Checking out 1 license(s) of feature: 'Pegasus_LVS' version 22.1
+INFO:    License checkout successful ... 2026-04-28 16:28:22
+Tool:      pegasusBuildNetlist 22.14-s007, sub-version s007
+
+COMMAND LINE INTERFACE
+   help                  This information 
+   cdl                   Load cdl     file
+   vlg                   Load verilog file
+   out                   Output filename  
+   top                   Top cell name    
+   q                     Exit             
+
+CmdLine: /share/instsww/cadence/PEGASUS221/tools.lnx86/Pegasus/bin/64bit/pegasusBuildNetlist -o /scratch/cs199-akc/virtuoso/usb2_lib/hs_inv_cell.cdl -tc hs_inv_cell -global_log_file /scratch/cs199-akc/virtuoso/usb2_lib//pegasusuibnl.log 
+> o /scratch/cs199-akc/virtuoso/usb2_lib/hs_inv_cell.cdl
+> tc hs_inv_cell
+> q
+Quiting...
+INFO:    Checking in all SoftShare licenses.

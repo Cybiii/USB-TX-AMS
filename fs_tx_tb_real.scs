@@ -1,0 +1,99 @@
+// Real transistor-level FS USB2 TX testbench.
+// Uses sky130_fd_io__top_gpiov2 subckt directly from sky130_fd_io.spice
+// (~thousand transistors per pad cell, vs the behavioral stub).
+
+simulator lang=spectre
+global 0
+
+// ---- Spectre options needed before SPICE-mode includes ----
+simulatorOptions options reltol=1e-2 vabstol=1e-3 iabstol=1e-7 \
+                         temp=27 tnom=27 gmin=1e-9 soft_bin=allmodels \
+                         cmin=10f max_consecutive_minstep=10000
+
+// ---- Sky130 device models (typical corner) ----
+include "/home/ff/eecs251b/sky130/sky130_cds/sky130_release_0.0.1/models/sky130.lib.spice" section=tt
+
+// ---- Patch: sky130 PDK ships res_generic_po commented out; restore it ----
+simulator lang=spice
+.model sky130_fd_pr__res_generic_po r rsh=48.2 tc1r=8.916e-4 tc2r=8.443e-7 tnom=30
+simulator lang=spectre
+
+// ---- The real gpiov2 subckt (and all dependencies) ----
+simulator lang=spice
+.include "/home/ff/eecs251b/sky130/sky130A/libs.ref/sky130_fd_io/spice/sky130_fd_io.spice"
+simulator lang=spectre
+
+// ---- Supplies: DC at full value (let DC analysis solve op-point) ----
+V_VDDIO (VDDIO 0) vsource type=dc dc=3.3
+V_VDD18 (vdd   0) vsource type=dc dc=1.8
+
+// ---- 3.3V "enable" signals: DC ----
+V_EN_H     (en_h     0) vsource type=dc dc=3.3
+V_EN_VDDA  (en_vdda  0) vsource type=dc dc=3.3
+V_EN_VSW   (en_vsw   0) vsource type=dc dc=3.3
+V_HLD_H_N  (hld_h_n  0) vsource type=dc dc=3.3
+
+// ---- 1.8V config signals (push-pull mode 3'b110, analog/holds disabled) ----
+V_DM2      (dm2      0) vsource type=dc dc=1.8
+V_DM1      (dm1      0) vsource type=dc dc=1.8
+V_DM0      (dm0      0) vsource type=dc dc=0
+V_INP_DIS  (inp_dis  0) vsource type=dc dc=1.8
+V_EN_VDDIO (en_vddio 0) vsource type=dc dc=1.8
+
+// ---- Stimulus: VPO/VMO toggle anti-phase (J/K) starting 1us; OEB low when driving ----
+// OEB transitions to hi at 4us to test tri-state
+// OEB held low (driving) for entire sim. VPO/VMO toggle anti-phase from t=200ns.
+V_OEB (OEB 0) vsource type=dc dc=0
+V_VPO (VPO 0) vsource type=pulse val0=0 val1=1.8 period=800n width=400n \
+                                rise=50n fall=50n delay=200n
+V_VMO (VMO 0) vsource type=pulse val0=0 val1=1.8 period=800n width=400n \
+                                rise=50n fall=50n delay=600n
+
+// ---- Bus loads (USB2 FS spec: 50 pF on each line) ----
+C_DP (DP 0) capacitor c=50p
+C_DM (DM 0) capacitor c=50p
+
+// ---- DP and DM gpiov2 instances (full 39-port subckt, in spice syntax) ----
+simulator lang=spice
+* port order:
+* AMUXBUS_A AMUXBUS_B ANALOG_EN ANALOG_POL ANALOG_SEL
+* DM[2] DM[1] DM[0]
+* ENABLE_H ENABLE_INP_H ENABLE_VDDA_H ENABLE_VDDIO ENABLE_VSWITCH_H
+* HLD_H_N HLD_OVR IB_MODE_SEL
+* IN IN_H INP_DIS OE_N OUT PAD
+* PAD_A_ESD_0_H PAD_A_ESD_1_H PAD_A_NOESD_H
+* SLOW TIE_HI_ESD TIE_LO_ESD
+* VCCD VCCHIB VDDA VDDIO VDDIO_Q
+* VSSA VSSD VSSIO VSSIO_Q VSWITCH VTRIP_SEL
+
+XI_DP
++ amux_dp_a amux_dp_b 0 0 0
++ dm2 dm1 dm0
++ en_h 0 en_vdda en_vddio en_vsw
++ hld_h_n 0 0
++ in_dp in_h_dp inp_dis OEB VPO DP
++ esd0_dp esd1_dp noesd_dp
++ 0 tie_hi_dp tie_lo_dp
++ vdd vdd VDDIO VDDIO VDDIO
++ 0 0 0 0 VDDIO  0
++ sky130_fd_io__top_gpiov2
+
+XI_DM
++ amux_dm_a amux_dm_b 0 0 0
++ dm2 dm1 dm0
++ en_h 0 en_vdda en_vddio en_vsw
++ hld_h_n 0 0
++ in_dm in_h_dm inp_dis OEB VMO DM
++ esd0_dm esd1_dm noesd_dm
++ 0 tie_hi_dm tie_lo_dm
++ vdd vdd VDDIO VDDIO VDDIO
++ 0 0 0 0 VDDIO  0
++ sky130_fd_io__top_gpiov2
+
+simulator lang=spectre
+
+// ---- Analyses ----
+tran tran stop=2u errpreset=liberal method=gear2only
+saveOptions options save=selected
+save VPO VMO OEB DP DM VDDIO vdd en_h en_vddio en_vdda en_vsw hld_h_n
+save dm0 dm1 dm2 inp_dis

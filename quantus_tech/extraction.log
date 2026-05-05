@@ -1,0 +1,27 @@
+
+
+  Cadence Quantus Extraction - 64-bit Parasitic Extractor - Version
+22.1.1-p041 Mon Apr 17 07:53:34 PDT 2023
+---------------------------------------------------------------------------------------------------------------
+                                  Copyright 2023 Cadence Design Systems,
+Inc.
+
+
+ERROR (EXTQRCXOPT-161) : Unknown option / argument : output_db_DSPF -file.  The option may be
+spelled incorrectly or may not be compatible with the specified command. 
+Correct the command file and rerun extraction.
+
+ERROR (EXTQRCXOPT-266) : At line 1 of file run_extraction.qi :
+The "process_technology -technology_directory" option is not applicable in
+cell level flow.
+
+Ending at 2026-May-04 20:35:54 (2026-May-05 03:35:54 GMT).
+  Executed by:           cs199-akc
+  Execution host:        eda-1.EECS.Berkeley.EDU
+  Run duration:          00:00:00 CPU time, 00:00:00 clock time
+  Memory used:           210M
+  Warning messages:      0
+  Error messages:        2
+
+Exit code 2.
+Cadence Quantus Extraction exited unsuccessfully.

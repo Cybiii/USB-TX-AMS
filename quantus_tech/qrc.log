@@ -1,0 +1,4908 @@
+
+
+  Cadence Quantus Extraction - 64-bit Parasitic Extractor - Version
+22.1.1-p041 Mon Apr 17 07:53:34 PDT 2023
+---------------------------------------------------------------------------------------------------------------
+                                  Copyright 2023 Cadence Design Systems,
+Inc.
+
+
+======================================================
+Command-file Commands and Options
+======================================================
+
+==================================
+COMMAND capacitance:
+==================================
+
+  Options are:
+  ---------------------
+
+     -coupling:
+        Argument takes any enumerated [ default advanced ] value.
+        Default value is "default".
+
+     -decoupling_factor:
+        Argument takes any float value.
+        Default value is "0.0".
+
+     -ground_net:
+        Argument takes any string value.
+        Default value is "".
+
+     -ground_substrate_floating_nets:
+        Argument takes any enumerated [ false true advanced ] value.
+        Default value is "false".
+
+     -max_checking_distance:
+        Argument takes any enumerated [ default extended ] value.
+        Default value is "default".
+
+     -mode:
+        Argument takes any enumerated [ fast default advanced fast_advanced
+high optimized super 2019 ] value.
+        Default value is "default".
+
+     -partial_cap_blocking:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -substrate_fill:
+        Argument takes any enumerated [ auto ground ] value.
+        Default value is "auto".
+
+     -virtual_ground_net:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND device_reduction:
+==================================
+
+  Options are:
+  ---------------------
+
+     -m_factor:
+        Argument takes any float value.
+        Default value is "1.79769e+308".
+
+     -m_factor_exclude_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -m_factor_keep_res:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -m_factor_sd:
+        Argument takes any float value.
+        Default value is "1.79769e+308".
+
+     -m_factor_summed_widths:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -split_hv_mos_options:
+        Argument takes any string value.
+        Default value is "".
+
+     -split_wide_mos:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -split_wide_mos_options:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND distributed_processing:
+==================================
+
+  Options are:
+  ---------------------
+
+     -disable_proxy_mode:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -drm_command:
+        Argument takes any string value.
+        Default value is "".
+
+     -drm_number:
+        Argument takes any integer value.
+        Default value is "64".
+
+     -drm_type:
+        Argument takes any string value.
+        Default value is "".
+
+     -field_solver_config:
+        Argument takes any string value.
+        Default value is "".
+
+     -lsf_command:
+        Argument takes any string value.
+        Default value is "".
+
+     -lsf_number:
+        Argument takes any integer value.
+        Default value is "64".
+
+     -multi_cpu:
+        Argument takes any integer value.
+        Default value is "1".
+
+     -multi_machine:
+        Argument takes any string value.
+        Default value is "".
+
+     -num_of_trials:
+        Argument takes any integer value.
+        Default value is "0".
+
+     -sge_command:
+        Argument takes any string value.
+        Default value is "".
+
+     -sge_number:
+        Argument takes any integer value.
+        Default value is "64".
+
+     -stacksize:
+        Argument takes any string value.
+        Default value is "unlimited".
+
+     -timeout:
+        Argument takes any integer value.
+        Default value is "300".
+
+==================================
+COMMAND extract:
+==================================
+
+  Options are:
+  ---------------------
+
+     -coupling_cap_convergence:
+        Argument takes any string value.
+        Default value is "".
+
+     -coupling_cap_threshold:
+        Argument takes any string value.
+        Default value is "".
+
+     -extract_explicit_via_cap:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -extract_gate_diffusion_fringing_cap:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -extract_via_cap:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -field_solver_advanced:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -field_solver_find_repetitions:
+        Argument takes any enumerated [ false true auto ] value.
+        Default value is "auto".
+
+     -field_solver_type:
+        Argument takes any enumerated [ deterministic probabilistic ]
+value.
+        Default value is "probabilistic".
+
+     -high_accuracy:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -inductance_nets_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -original_extract_type:
+        Argument takes any enumerated [ cap both ] value.
+        Default value is "cap".
+
+     -selection:
+        Argument takes any multivalued [ type:NET_SELECT_ENUM value1:STRING
+value2:STRING ] value.
+        Default value is "all".
+
+     -selection_dividing_layers_type:
+        Argument takes any enumerated [ GT GE LT LE ] value.
+        Default value is "GT".
+
+     -selection_layers:
+        Argument takes any string value.
+        Default value is "".
+
+     -steady_random_walk:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -substrate_nets_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -total_cap_convergence:
+        Argument takes any string value.
+        Default value is "".
+
+     -total_cap_threshold:
+        Argument takes any string value.
+        Default value is "".
+
+     -type:
+        Argument takes any enumerated [ none r_only c_only_decoupled
+c_only_coupled c_only_decoupled_to_substrate rc_decoupled rc_coupled
+rc_decoupled_to_substrate rlc_decoupled rlc_coupled
+rlc_decoupled_to_substrate rlck_decoupled rlck_coupled
+rlck_decoupled_to_substrate substrate_only ] value.
+        Default value is "none".
+
+     -unselected_type:
+        Argument takes any enumerated [ none r_only c_only_decoupled
+c_only_coupled c_only_decoupled_to_substrate rc_decoupled rc_coupled
+rc_decoupled_to_substrate rlc_decoupled rlc_coupled
+rlc_decoupled_to_substrate rlck_decoupled rlck_coupled
+rlck_decoupled_to_substrate substrate_only ] value.
+        Default value is "none".
+
+     -use_field_solver:
+        Argument takes any enumerated [ none default_accuracy high_accuracy
+] value.
+        Default value is "none".
+
+==================================
+COMMAND extraction_setup:
+==================================
+
+  Options are:
+  ---------------------
+
+     -admit_rg_delta:
+        Argument takes any enumerated [ POSITIVE ON OFF ] value.
+        Default value is "POSITIVE".
+
+     -analysis:
+        Argument takes any enumerated [ ir em timing ] value.
+        Default value is "timing".
+
+     -array_vias_spacing:
+        Argument takes any string value.
+        Default value is "auto".
+
+     -assignable_partial_virtual_ground_plane:
+        Argument takes any multivalued [ XLO:FLOAT YLO:FLOAT XHI:FLOAT
+YHI:FLOAT ] value.
+        Default value is "".
+
+     -background_density_map:
+        Argument takes any multivalued [ DESIGN_NAME:STRING
+BACKGROUND_DENSITY:FLOAT ] value.
+        Default value is "".
+
+     -cerebrus_license_only:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -change_bias_direction:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -change_lithobias_direction:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -change_overhang_direction:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -cluster_vias_in_em:
+        Argument takes any enumerated [ not_set true false ] value.
+        Default value is "not_set".
+
+     -color_aware_ws_rcc_scaling:
+        Argument takes any string value.
+        Default value is "".
+
+     -coplanar_layer_rule:
+        Argument takes any multivalued [ RULE_NAME:STRING LAYER_NAME:STRING
+] value.
+        Default value is "".
+
+     -coplanar_layer_rule_map:
+        Argument takes any multivalued [ LEF_LAYER_NAME:STRING
+RULE_NAME:STRING ] value.
+        Default value is "".
+
+     -copy_port_to_obs:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -custom_dpt_corner:
+        Argument takes any string value.
+        Default value is "".
+
+     -delete_layers:
+        Argument takes any string value.
+        Default value is "".
+
+     -delete_layers_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -delta_gate_ckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -delta_gate_ckt_by_device:
+        Argument takes any string value.
+        Default value is "".
+
+     -delta_gate_ckt_by_gate:
+        Argument takes any string value.
+        Default value is "".
+
+     -delta_gate_ckt_pi_distribution:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -density_bounding_box:
+        Argument takes any multivalued [ TYPE:DENSITY_ENUM XLO:INTEGER
+YLO:INTEGER XHI:INTEGER YHI:INTEGER ] value.
+        Default value is "".
+
+     -density_tile_alignment:
+        Argument takes any enumerated [ lower_left center
+variable_stepper_window_width ] value.
+        Default value is "lower_left".
+
+     -design_stacking_xml_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -detect_pg_missing_pins:
+        Argument takes any boolean value.
+        Default value is "TRUE".
+
+     -device_gate_pi_distribution:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -disable_erosion_effects:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -double_gate_conn:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -em_priority:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_active_via_fill_processing:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_bump_instance:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_corner_relaxation:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_diffusion_resistance_equations:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -enable_dpt_color_import:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -enable_eco_mode:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_HPB_extraction:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_iip2_flow:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_layer_bias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_sensitivity_extraction:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_TSV_Cc_model:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_tsv_instance:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_TSV_STA_Cc_model:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -error_on_dirty_design:
+        Argument takes any boolean value.
+        Default value is "FALSE".
+
+     -explode_port_cells:
+        Argument takes any multivalued [ CELL_NAME:STRING PORT_NAME:STRING
+] value.
+        Default value is "".
+
+     -extract_dangling_io_ports:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -extract_idx:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -flag_residual_vias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -floating_shape_optimization:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_array_via_by_layer:
+        Argument takes any string value.
+        Default value is "".
+
+     -fracture_by_net_frequency_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -fs_honor_blocking_for_floating_cc:
+        Argument takes any string value.
+        Default value is "".
+
+     -fs_polynomial_erosion_model:
+        Argument takes any enumerated [ auto advanced ] value.
+        Default value is "auto".
+
+     -fs_programming_deck_options_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -fs_thickness_scaling_factor:
+        Argument takes any multivalued [ LAYER:STRING SCALE:FLOAT ] value.
+        Default value is "".
+
+     -fs_window_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -gds_active_fill_layer_map:
+        Argument takes any multivalued [ DESIGN_NAME:STRING GDS_NUM:INTEGER
+GDS_DATA_TYPE:INTEGER ] value.
+        Default value is "".
+
+     -gds_fill_layer_map:
+        Argument takes any multivalued [ DESIGN_NAME:STRING GDS_NUM:INTEGER
+GDS_DATA_TYPE:INTEGER ] value.
+        Default value is "".
+
+     -gds_fill_layer_map_by_color:
+        Argument takes any multivalued [ COLOR:STRING DESIGN_NAME:STRING
+GDS_NUM:INTEGER GDS_DATA_TYPE:INTEGER ] value.
+        Default value is "".
+
+     -gds_HPB_layer_map:
+        Argument takes any multivalued [ DESIGN_NAME:STRING GDS_NUM:INTEGER
+GDS_DATA_TYPE:INTEGER ] value.
+        Default value is "".
+
+     -gds_layer_map:
+        Argument takes any multivalued [ DESIGN_NAME:STRING GDS_NUM:INTEGER
+GDS_DATA_TYPE:INTEGER ] value.
+        Default value is "".
+
+     -gds_layer_map_by_color:
+        Argument takes any multivalued [ COLOR:STRING DESIGN_NAME:STRING
+GDS_NUM:INTEGER GDS_DATA_TYPE:INTEGER ] value.
+        Default value is "".
+
+     -global_frequency:
+        Argument takes any float value.
+        Default value is "0.0".
+
+     -high_r_layers:
+        Argument takes any string value.
+        Default value is "".
+
+     -high_r_regions:
+        Argument takes any multivalued [ LAYER:STRING VALUE:FLOAT ] value.
+        Default value is "".
+
+     -idx_die_instance_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -idx_pair:
+        Argument takes any multivalued [ TOP:STRING BOT:STRING ] value.
+        Default value is "".
+
+     -ignore_cells_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -ignore_conn_to_bump:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -ignore_invalid_colored_shape:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -ignore_invalid_vias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -ignore_pin_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -ignore_pushdown_blockages:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -ignore_unconnected_bump_cells:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -ihdb_command:
+        Argument takes any string value.
+        Default value is ".".
+
+     -ihdb_command_file:
+        Argument takes any string value.
+        Default value is ".".
+
+     -ihdb_top_cell:
+        Argument takes any string value.
+        Default value is "".
+
+     -include_gate_forming_layers:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_pin_to_net_coupling:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -keep_multi_port_pin:
+        Argument takes any boolean value.
+        Default value is "NONE".
+
+     -layer_bias:
+        Argument takes any multivalued [ LAYER:STRING VALUE:FLOAT
+TYPE:LAYER_BIAS_TYPE ] value.
+        Default value is "".
+
+     -layer_max_etch_aspect_ratio_map:
+        Argument takes any multivalued [ LAYER:STRING ASPECT_RATIO:FLOAT ]
+value.
+        Default value is "".
+
+     -layout_scale:
+        Argument takes any float value.
+        Default value is "1.0".
+
+     -lic_queue:
+        Argument takes any integer value.
+        Default value is "0".
+
+     -low_memory_usage:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -macro_cell_port_checking:
+        Argument takes any string value.
+        Default value is "".
+
+     -macro_cells_type:
+        Argument takes any string value.
+        Default value is "default".
+
+     -max_density_fracture_length:
+        Argument takes any float value.
+        Default value is "0.0".
+
+     -max_fracture_length:
+        Argument takes any float value.
+        Default value is "100.0".
+
+     -max_fracture_length_by_layer:
+        Argument takes any multivalued [ LAYER:STRING VALUE:FLOAT ] value.
+        Default value is "".
+
+     -max_fracture_length_unit:
+        Argument takes any enumerated [ MICRONS SQUARES ] value.
+        Default value is "MICRONS".
+
+     -max_fracture_via_count:
+        Argument takes any integer value.
+        Default value is "100".
+
+     -max_resistance_mesh_size_error:
+        Argument takes any float value.
+        Default value is "10.0".
+
+     -max_via_array_count:
+        Argument takes any integer value.
+        Default value is "0".
+
+     -max_via_array_count_by_layer:
+        Argument takes any multivalued [ LAYER:STRING LSIZE:FLOAT ] value.
+        Default value is "".
+
+     -max_via_array_size:
+        Argument takes any multivalued [ LAYER:STRING LSIZE:INTEGER ]
+value.
+        Default value is "".
+
+     -max_via_array_size_by_layer:
+        Argument takes any multivalued [ LAYER:STRING LSIZE:STRING ] value.
+        Default value is "".
+
+     -net_name_space:
+        Argument takes any enumerated [ LAYOUT SCHEMATIC ] value.
+        Default value is "LAYOUT".
+
+     -nonmanhattan_resistance:
+        Argument takes any enumerated [ default_accuracy high_accuracy ]
+value.
+        Default value is "default_accuracy".
+
+     -oasis_active_fill_layer_map:
+        Argument takes any multivalued [ DESIGN_NAME:STRING GDS_NUM:INTEGER
+GDS_DATA_TYPE:INTEGER ] value.
+        Default value is "".
+
+     -oasis_fill_layer_map:
+        Argument takes any multivalued [ DESIGN_NAME:STRING GDS_NUM:INTEGER
+GDS_DATA_TYPE:INTEGER ] value.
+        Default value is "".
+
+     -oasis_fill_layer_map_by_color:
+        Argument takes any multivalued [ COLOR:STRING DESIGN_NAME:STRING
+GDS_NUM:INTEGER GDS_DATA_TYPE:INTEGER ] value.
+        Default value is "".
+
+     -oasis_layer_map:
+        Argument takes any multivalued [ DESIGN_NAME:STRING GDS_NUM:INTEGER
+GDS_DATA_TYPE:INTEGER ] value.
+        Default value is "".
+
+     -oasis_layer_map_by_color:
+        Argument takes any multivalued [ COLOR:STRING DESIGN_NAME:STRING
+GDS_NUM:INTEGER GDS_DATA_TYPE:INTEGER ] value.
+        Default value is "".
+
+     -override_eco_reference:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -parasitic_blocking_device_cells_block_substrate_cap:
+        Argument takes any enumerated [ true false ] value.
+        Default value is "false".
+
+     -parasitic_blocking_device_cells_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -parasitic_blocking_device_cells_floating_pins:
+        Argument takes any enumerated [ true false ] value.
+        Default value is "false".
+
+     -parasitic_blocking_device_cells_ground_floating_pins:
+        Argument takes any enumerated [ true false ] value.
+        Default value is "false".
+
+     -parasitic_blocking_device_cells_type:
+        Argument takes any enumerated [ GRAY WHITE ] value.
+        Default value is "white".
+
+     -parasitic_res_width_change_percentage:
+        Argument takes any float value.
+        Default value is "10.0".
+
+     -pin_close_to_driver:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -port_checker_utility:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -promote_bump_ports:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -promote_explode_ports:
+        Argument takes any enumerated [ none r_only c_only rc ] value.
+        Default value is "none".
+
+     -promote_feedthru_ports:
+        Argument takes any enumerated [ none r_only c_only rc true false ]
+value.
+        Default value is "none".
+
+     -promote_feedthru_ports_nonoutputpins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -promote_instance_ports:
+        Argument takes any enumerated [ none r_only c_only rc ] value.
+        Default value is "none".
+
+     -promote_pin_pad:
+        Argument takes any enumerated [ NONE LOGICAL PHYSICAL ] value.
+        Default value is "NONE".
+
+     -rccompare:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -rccompare_options:
+        Argument takes any string value.
+        Default value is "".
+
+     -remove_fill_fill_overlap:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -remove_net_pin_overlap:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -report_invalid_colored_shape:
+        Argument takes any enumerated [ NONE WARNING ERROR ] value.
+        Default value is "none".
+
+     -report_missing_color:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -res_gate_default_factor:
+        Argument takes any float value.
+        Default value is "2.0".
+
+     -res_gate_factor:
+        Argument takes any multivalued [ FACTOR:FLOAT LAYER:STRING ] value.
+        Default value is "".
+
+     -resistance_mesh:
+        Argument takes any multivalued [ LAYER:STRING LSIZE:FLOAT ] value.
+        Default value is "".
+
+     -resistance_mesh_adaptive:
+        Argument takes any enumerated [ advanced default true false
+finite_difference ] value.
+        Default value is "false".
+
+     -resistance_mesh_advanced_via_merging:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -resistance_mesh_automatic_size:
+        Argument takes any string value.
+        Default value is "".
+
+     -resistance_mesh_automatic_via_layers:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -resistance_mesh_corner_square_counting:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -resistance_mesh_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -resistance_mesh_more_square_counting:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -resistance_mesh_region:
+        Argument takes any string value.
+        Default value is "".
+
+     -resistance_mesh_size_k_factor:
+        Argument takes any float value.
+        Default value is "1.0".
+
+     -resistance_mesh_size_k_factor_by_layer:
+        Argument takes any multivalued [ LAYER:STRING VALUE:FLOAT ] value.
+        Default value is "".
+
+     -resistance_mesh_square_counting_buffer:
+        Argument takes any float value.
+        Default value is "1.0".
+
+     -resistance_mesh_via_layers:
+        Argument takes any string value.
+        Default value is "".
+
+     -resistance_mesh_via_layers_by_array_number:
+        Argument takes any multivalued [ LAYER:STRING LSIZE:FLOAT ] value.
+        Default value is "".
+
+     -set_ihdb:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_res_devices:
+        Argument takes any string value.
+        Default value is "".
+
+     -sliver_reduction_ratio:
+        Argument takes any float value.
+        Default value is "0".
+
+     -split_via_by_unit_area:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -stacked_via_effect:
+        Argument takes any boolean value.
+        Default value is "TRUE".
+
+     -stitch_bump_cells_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -stitch_bump_model:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -stitch_tsv_model:
+        Argument takes any enumerated [ none r_only rc rlc ] value.
+        Default value is "none".
+
+     -stream_layer_map:
+        Argument takes any multivalued [ DESIGN_NAME:STRING GDS_NUM:STRING
+GDS_DATA_TYPE:STRING USE_TYPE:STRING COLOR:STRING ] value.
+        Default value is "".
+
+     -stream_layer_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -strict_maskshift_checking:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -support_default_ndr_in_def:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -tcn_api_config:
+        Argument takes any string value.
+        Default value is "".
+
+     -tcn_api_models:
+        Argument takes any string value.
+        Default value is "".
+
+     -technology_auto_layer_map:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -technology_layer_map:
+        Argument takes any multivalued [ DESIGN_NAME:STRING
+TECH_NAME:STRING ] value.
+        Default value is "".
+
+     -technology_lef_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -technology_lef_map_file:
+        Argument takes any string value.
+        Default value is ".".
+
+     -tsv_subckt_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -ubump_subckt_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -update_lef_layer_type_to_specialcut:
+        Argument takes any string value.
+        Default value is "".
+
+     -use_stream_layer_map_for_openshortviewer:
+        Argument takes any boolean value.
+        Default value is "FALSE".
+
+     -via_stapling_exclude_blocks:
+        Argument takes any string value.
+        Default value is "".
+
+     -via_stapling_file:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND filter_cap:
+==================================
+
+  Options are:
+  ---------------------
+
+     -cap_threshold:
+        Argument takes any float value.
+        Default value is "0.0".
+
+     -exclude_canonical_res_terminals_cc:
+        Argument takes any enumerated [ auto false directly_connected ]
+value.
+        Default value is "auto".
+
+     -exclude_canonical_res_terminals_threshold:
+        Argument takes any float value.
+        Default value is "0.8".
+
+     -exclude_floating_decoupling_factor:
+        Argument takes any float value.
+        Default value is "0.5".
+
+     -exclude_floating_nets:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -exclude_floating_nets_limit:
+        Argument takes any integer value.
+        Default value is "1000".
+
+     -exclude_self_cap:
+        Argument takes any enumerated [ extended true false ] value.
+        Default value is "false".
+
+     -extended_self_cap_recursive:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND filter_coupling_cap:
+==================================
+
+  Options are:
+  ---------------------
+
+     -cap_filtering_mode:
+        Argument takes any enumerated [ absolute_and_relative
+absolute_or_relative ] value.
+        Default value is "absolute_and_relative".
+
+     -coupling_cap_threshold_absolute:
+        Argument takes any float value.
+        Default value is "3.0".
+
+     -coupling_cap_threshold_relative:
+        Argument takes any float value.
+        Default value is "0.03".
+
+     -decoupled_to_substrate:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -total_cap_threshold:
+        Argument takes any float value.
+        Default value is "5.0".
+
+==================================
+COMMAND filter_res:
+==================================
+
+  Options are:
+  ---------------------
+
+     -keep_pin_shorting_res:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -keep_pin_shorting_res_by_layer:
+        Argument takes any enumerated [ bwires mwires qwires dwires xwires
+rwires lwires cwires totalwireslayer ] value.
+        Default value is "bwires".
+
+     -merge_parallel_res:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -merge_parallel_via:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -min_res:
+        Argument takes any float value.
+        Default value is "0.001".
+
+     -min_res_by_layer:
+        Argument takes any multivalued [ LAYER:STRING VALUE:FLOAT ] value.
+        Default value is "".
+
+     -min_res_by_layer_auto:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -min_res_centering:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -remove_dangling_res:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND global_nets:
+==================================
+
+  Options are:
+  ---------------------
+
+     -force_global_nets:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -import_from_lvs:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -nets:
+        Argument takes any string value.
+        Default value is "".
+
+     -nets_file:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND graybox:
+==================================
+
+  Options are:
+  ---------------------
+
+     -blackbox_cells_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -def_cells_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -density_cell_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -foreign_name_map:
+        Argument takes any multivalued [ LEFCELL:STRING GDSCELL:STRING ]
+value.
+        Default value is "".
+
+     -foreign_name_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -halt_on_missing_foreign_data:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -type:
+        Argument takes any enumerated [ NONE LAYOUT LEF_OBSTRUCTION ANY
+BLOCKING ] value.
+        Default value is "none".
+
+     -uniquify_gds_cells:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -use_macro_density:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND hierarchical_extract:
+==================================
+
+  Options are:
+  ---------------------
+
+     -hierarchical_cell_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -split_feedthrough_pins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -split_feedthrough_pins_delimiter:
+        Argument takes any string value.
+        Default value is "%".
+
+     -split_feedthrough_pins_distance:
+        Argument takes any float value.
+        Default value is "0.0".
+
+==================================
+COMMAND inductance:
+==================================
+
+  Options are:
+  ---------------------
+
+     -extract_layer_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -filter_size:
+        Argument takes any float value.
+        Default value is "2.0".
+
+     -interaction_region:
+        Argument takes any string value.
+        Default value is "".
+
+     -max_frequency:
+        Argument takes any float value.
+        Default value is "0.0".
+
+     -mutual_ind_max_distance:
+        Argument takes any float value.
+        Default value is "200".
+
+     -mutual_ind_max_nets_per_region:
+        Argument takes any integer value.
+        Default value is "1".
+
+     -peec_model:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -wide_band_model:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND input_db -type assura:
+==================================
+
+  Options are:
+  ---------------------
+
+     -design_cell_name:
+        Argument takes any multivalued [ cell:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -design_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -directory_name:
+        Argument takes any string value.
+        Default value is ".".
+
+     -format:
+        Argument takes any enumerated [ DFII GDS LEF DEF ] value.
+        Default value is "DFII".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -icell_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -libgen_library_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -library_definitions_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -probe_text_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -run_name:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND input_db -type binary:
+==================================
+
+  Options are:
+  ---------------------
+
+     -directory_name:
+        Argument takes any string value.
+        Default value is ".".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -libgen_library_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND input_db -type calibre:
+==================================
+
+  Options are:
+  ---------------------
+
+     -design_cell_name:
+        Argument takes any multivalued [ cell:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -device_properties_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -device_property_value:
+        Argument takes any integer value.
+        Default value is "7".
+
+     -directory_name:
+        Argument takes any string value.
+        Default value is ".".
+
+     -em_ports_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -extview_display_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -format:
+        Argument takes any enumerated [ DFII GDS LEF DEF ] value.
+        Default value is "DFII".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -icell_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -instance_property_value:
+        Argument takes any integer value.
+        Default value is "6".
+
+     -layer_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -libgen_library_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -library_cell_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -library_definitions_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -net_property_value:
+        Argument takes any integer value.
+        Default value is "5".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -probe_text_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -promote_layout_text:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -run_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -set_dbu:
+        Argument takes any integer value.
+        Default value is "0".
+
+     -svdb_directory_name:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND input_db -type def:
+==================================
+
+  Options are:
+  ---------------------
+
+     -bump_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -copy_def_macropin:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -def_file_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -def_file_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -design_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -eco_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_ports_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -gds_file_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -gds_file_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -ignore_invalid_vias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -ignore_lef_macro_tsv_ports:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -lef_file_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -lef_file_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -libgen_library_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -oasis_file_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -oasis_file_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -unified_db_gds_file_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -unified_db_gds_file_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -unified_db_oasis_file_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -unified_db_oasis_file_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -use_lef_for_def_hierarchy:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -use_lef_pin:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND input_db -type dracula:
+==================================
+
+  Options are:
+  ---------------------
+
+     -directory_name:
+        Argument takes any string value.
+        Default value is ".".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -run_name:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND input_db -type gds:
+==================================
+
+  Options are:
+  ---------------------
+
+     -agds_base_path:
+        Argument takes any string value.
+        Default value is "".
+
+     -design_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -device_property_value:
+        Argument takes any integer value.
+        Default value is "7".
+
+     -instance_property_value:
+        Argument takes any integer value.
+        Default value is "6".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -net_property_value:
+        Argument takes any integer value.
+        Default value is "5".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -offset_x:
+        Argument takes any float value.
+        Default value is "0".
+
+     -offset_y:
+        Argument takes any float value.
+        Default value is "0".
+
+     -orientation:
+        Argument takes any enumerated [ R0 R90 R180 R270 MX MX90 MY MY90 ]
+value.
+        Default value is "R0".
+
+     -svdb_directory_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -top_cell:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND input_db -type hpb:
+==================================
+
+  Options are:
+  ---------------------
+
+     -gds_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -offset_x:
+        Argument takes any float value.
+        Default value is "0".
+
+     -offset_y:
+        Argument takes any float value.
+        Default value is "0".
+
+     -orientation:
+        Argument takes any enumerated [ R0 R90 R180 R270 MX MX90 MY MY90 ]
+value.
+        Default value is "R0".
+
+     -top_cell:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND input_db -type metal_fill:
+==================================
+
+  Options are:
+  ---------------------
+
+     -gds_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -metal_fill_top_cell:
+        Argument takes any string value.
+        Default value is "".
+
+     -mix_real_virtual_metal_fill:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -oasis_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -offset_x:
+        Argument takes any float value.
+        Default value is "0".
+
+     -offset_y:
+        Argument takes any float value.
+        Default value is "0".
+
+     -orientation:
+        Argument takes any enumerated [ R0 R90 R180 R270 MX MX90 MY MY90 ]
+value.
+        Default value is "R0".
+
+     -retain_block_stream_metal_fill:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -retain_def_metal_fill:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -retain_virtual_metal_fill:
+        Argument takes any string value.
+        Default value is "".
+
+     -unified_db_gds_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -unified_db_oasis_file:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND input_db -type ndevr:
+==================================
+
+  Options are:
+  ---------------------
+
+     -design_cell_name:
+        Argument takes any multivalued [ cell:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -directory_name:
+        Argument takes any string value.
+        Default value is ".".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -run_name:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND input_db -type oa:
+==================================
+
+  Options are:
+  ---------------------
+
+     -design_cell_name:
+        Argument takes any multivalued [ cell:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -design_cellview:
+        Argument takes any multivalued [ LIB_NAME:STRING CELL_NAME:STRING
+VIEW_NAME:STRING ] value.
+        Default value is "".
+
+     -gds_file_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -gds_file_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -libgen_library_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -library_cell_name:
+        Argument takes any multivalued [ cell:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -library_definitions_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -oa_cells_list:
+        Argument takes any multivalued [ LIB_NAME:STRING CELL_NAME:STRING
+VIEW_NAME:STRING ] value.
+        Default value is "".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -oa_default_rule_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -oasis_file_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -oasis_file_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -unified_db_gds_file_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -unified_db_gds_file_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -unified_db_oasis_file_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -unified_db_oasis_file_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -view_mapping_file:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND input_db -type pegasus:
+==================================
+
+  Options are:
+  ---------------------
+
+     -design_cell_name:
+        Argument takes any multivalued [ cell:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -device_properties_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -directory_name:
+        Argument takes any string value.
+        Default value is ".".
+
+     -em_ports_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -extview_display_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -format:
+        Argument takes any enumerated [ DFII GDS LEF DEF ] value.
+        Default value is "DFII".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -icell_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -libgen_library_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -library_cell_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -library_definitions_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -probe_text_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -run_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -set_dbu:
+        Argument takes any integer value.
+        Default value is "0".
+
+==================================
+COMMAND input_db -type pvs:
+==================================
+
+  Options are:
+  ---------------------
+
+     -design_cell_name:
+        Argument takes any multivalued [ cell:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -device_properties_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -directory_name:
+        Argument takes any string value.
+        Default value is ".".
+
+     -em_ports_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -extview_display_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -format:
+        Argument takes any enumerated [ DFII GDS LEF DEF ] value.
+        Default value is "DFII".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -icell_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -libgen_library_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -library_cell_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -library_definitions_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -probe_text_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -run_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -set_dbu:
+        Argument takes any integer value.
+        Default value is "0".
+
+==================================
+COMMAND input_db -type rdl:
+==================================
+
+  Options are:
+  ---------------------
+
+     -gds_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -lef_file_die_map:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+     -oa_cells_list_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -oasis_file:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND layer_blocking:
+==================================
+
+  Options are:
+  ---------------------
+
+     -block_assignable_partial_virtual_ground_plane:
+        Argument takes any string value.
+        Default value is "".
+
+     -block_assignable_virtual_ground_plane:
+        Argument takes any string value.
+        Default value is "".
+
+     -block_substrate:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND litho_extract:
+==================================
+
+  Options are:
+  ---------------------
+
+     -contour_dir:
+        Argument takes any string value.
+        Default value is "".
+
+     -outperform_config_file:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND log_file:
+==================================
+
+  Options are:
+  ---------------------
+
+     -abort_upon_missing_macro:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -debug_log:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -dump_options:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -file_name:
+        Argument takes any string value.
+        Default value is "qrc.log".
+
+     -lenient_error_reporting:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -max_drc_messages:
+        Argument takes any integer value.
+        Default value is "1000".
+
+     -max_error_messages:
+        Argument takes any integer value.
+        Default value is "100".
+
+     -max_info_messages:
+        Argument takes any integer value.
+        Default value is "1000".
+
+     -max_warning_messages:
+        Argument takes any integer value.
+        Default value is "10".
+
+     -message_config_file:
+        Argument takes any string value.
+        Default value is "message_config.xml".
+
+     -report_details:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -report_outside_diearea_object:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -report_outside_diearea_object_error_limit:
+        Argument takes any integer value.
+        Default value is "1".
+
+     -report_peak_disk_usage:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -report_shorts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -strict_error_reporting:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND metal_fill:
+==================================
+
+  Options are:
+  ---------------------
+
+     -type:
+        Argument takes any enumerated [ FLOATING GROUNDED VIRTUAL NONE
+EXCLUDE_GATE_LAYERS ] value.
+        Default value is "floating".
+
+==================================
+COMMAND mos_diffusion_parameter_extraction:
+==================================
+
+  Options are:
+  ---------------------
+
+     -add_lvs_extracted_res:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -area_perimeter:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -auto_accuracy_downgrade:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -res:
+        Argument takes any enumerated [ fast moderate accurate ] value.
+        Default value is "fast".
+
+==================================
+COMMAND mos_poly_parameter_extraction:
+==================================
+
+  Options are:
+  ---------------------
+
+     -res:
+        Argument takes any enumerated [ default accurate ] value.
+        Default value is "default".
+
+==================================
+COMMAND output_db -type binary:
+==================================
+
+  Options are:
+  ---------------------
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND output_db -type coupling_cap_reports:
+==================================
+
+  Options are:
+  ---------------------
+
+     -cc_report_order:
+        Argument takes any enumerated [ absolute relative ] value.
+        Default value is "absolute".
+
+     -cc_report_size:
+        Argument takes any integer value.
+        Default value is "9223372036854775807".
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_incomplete_nets:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_used_gray_cells:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND output_db -type dspf:
+==================================
+
+  Options are:
+  ---------------------
+
+     -add_bulk_terminal:
+        Argument takes any enumerated [ false true limited ] value.
+        Default value is "false".
+
+     -add_cap_prefix:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -add_explicit_vias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -busbit_delimiter:
+        Argument takes any string value.
+        Default value is "[]".
+
+     -cdl_out_map_directory:
+        Argument takes any string value.
+        Default value is "".
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -compressed:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -delete_x:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -device_finger_delimiter:
+        Argument takes any string value.
+        Default value is "@".
+
+     -device_pin_order_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -disable_instances:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -disable_subnodes:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_layout_only_net_prefix:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -escape_special_character:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -header_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -include_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_coupled_nets:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_device_bounding_box:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layers:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_bounding_box:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_color:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_conductor_bounding_box:
+        Argument takes any enumerated [ multiple edge center edge_multiple
+false ] value.
+        Default value is "false".
+
+     -include_parasitic_res_length:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_model_by_sub_conductor:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_temp_coeff:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "false".
+
+     -include_parasitic_res_unit:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_via_array_bounding_box:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_via_array_bounding_box_by_layer:
+        Argument takes any string value.
+        Default value is "".
+
+     -include_parasitic_res_via_bounding_box_by_layer:
+        Argument takes any string value.
+        Default value is "".
+
+     -include_parasitic_res_width:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_sqprobe_comment:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -m_factor_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -map_eeq_to_master:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -match_res_cap:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -merge_feedthrough_pins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -netlist_coupling_values:
+        Argument takes any enumerated [ single double separate comment ]
+value.
+        Default value is "single".
+
+     -output_density_tiles:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_incomplete_nets:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_incomplete_nets_type:
+        Argument takes any enumerated [ no_pin one_pin disconnected_pin
+multiple_partitions floating_resistors ] value.
+        Default value is "no_pin".
+
+     -output_instances_to_file:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_multi_value_rc:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_pr_boundary:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_smallest_res_value:
+        Argument takes any float value.
+        Default value is "0.0001".
+
+     -output_unrouted_nets:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_used_gray_cells:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_xy:
+        Argument takes any enumerated [ CANONICAL_CAP PARASITIC_CAP
+CANONICAL_RES PARASITIC_RES DIODE MOS BIPOLAR GENERIC ] value.
+        Default value is "CANONICAL_CAP".
+
+     -parameter_name:
+        Argument takes any  value.
+        Default value is "".
+
+     -pin_cap_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -pin_delimiter:
+        Argument takes any string value.
+        Default value is ":".
+
+     -pin_order_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -postprocess_output_netlist:
+        Argument takes any string value.
+        Default value is "".
+
+     -preserve_generic_mos_parameter_case:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -probe_lvs_nets:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -promote_incomplete_net_pins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -reduce_i_cards:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -restore_non_existent_ground_net:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins_conservative:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins_exclusion:
+        Argument takes any string value.
+        Default value is "".
+
+     -short_incomplete_nets:
+        Argument takes any string value.
+        Default value is "".
+
+     -short_incomplete_nets_exclusion:
+        Argument takes any string value.
+        Default value is "".
+
+     -shorting_res_value:
+        Argument takes any float value.
+        Default value is "0.001".
+
+     -sub_node_char:
+        Argument takes any string value.
+        Default value is "#".
+
+     -subtype:
+        Argument takes any enumerated [ STANDARD EXTENDED
+EXTENDED_WITH_FS_LAYERS GENERIC PEARL PATHMILL PRIMETIME CELTICNDC STARN
+COMPATIBLE RV COMPACT ] value.
+        Default value is "GENERIC".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -units:
+        Argument takes any string value.
+        Default value is "MICRON".
+
+     -user_comment:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND output_db -type extracted_view:
+==================================
+
+  Options are:
+  ---------------------
+
+     -ad_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -add_cap_prefix:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -add_explicit_vias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -as_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -black_box_cell_view:
+        Argument takes any string value.
+        Default value is "".
+
+     -black_box_cell_view_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -cap_component:
+        Argument takes any multivalued [ name:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -cap_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -ccvs_hgain_property_name:
+        Argument takes any string value.
+        Default value is "hgain".
+
+     -ccvs_model_name:
+        Argument takes any multivalued [ cell:STRING view:STRING lib:STRING
+] value.
+        Default value is "ccvs".
+
+     -ccvs_vref_property_name:
+        Argument takes any string value.
+        Default value is "vref".
+
+     -cdl_out_map_directory:
+        Argument takes any string value.
+        Default value is "".
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -device_finger_delimiter:
+        Argument takes any string value.
+        Default value is "@".
+
+     -disable_property_transfer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_cellview_check:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -header_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -hierarchical_extracted_views_directory:
+        Argument takes any string value.
+        Default value is ".".
+
+     -hierarchical_extracted_views_prefix:
+        Argument takes any string value.
+        Default value is "".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -include_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layers:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_color:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_length:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_model_by_sub_conductor:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_temp_coeff:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "false".
+
+     -include_parasitic_res_width:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -ind1_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -ind2_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -ind_component:
+        Argument takes any multivalued [ name:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -ind_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -m_factor_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -mutual_ind_component:
+        Argument takes any multivalued [ name:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -mutual_ind_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -nrd_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -nrs_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -output_multi_value_rc:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_triplet_rc:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_xy:
+        Argument takes any enumerated [ CANONICAL_CAP PARASITIC_CAP
+CANONICAL_RES PARASITIC_RES DIODE MOS BIPOLAR GENERIC ] value.
+        Default value is "CANONICAL_CAP".
+
+     -pd_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -pin_order_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -postprocess_extracted_view:
+        Argument takes any string value.
+        Default value is "".
+
+     -postprocess_output_netlist:
+        Argument takes any string value.
+        Default value is "".
+
+     -preserve_generic_mos_parameter_case:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -ps_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -replace_square_busbit_delimiter:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -res_component:
+        Argument takes any multivalued [ name:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -res_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -save_fill_shapes:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins_conservative:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins_exclusion:
+        Argument takes any string value.
+        Default value is "".
+
+     -short_incomplete_nets:
+        Argument takes any string value.
+        Default value is "".
+
+     -short_incomplete_nets_exclusion:
+        Argument takes any string value.
+        Default value is "".
+
+     -sub_node_char:
+        Argument takes any string value.
+        Default value is "#".
+
+     -subtype:
+        Argument takes any enumerated [ STANDARD EXTENDED
+EXTENDED_WITH_FS_LAYERS GENERIC PEARL PATHMILL PRIMETIME CELTICNDC STARN
+COMPATIBLE RV COMPACT ] value.
+        Default value is "GENERIC".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -transfer_net_expression:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -view_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -vs_model_name:
+        Argument takes any multivalued [ cell:STRING view:STRING lib:STRING
+] value.
+        Default value is "vsource".
+
+     -vs_property_name:
+        Argument takes any string value.
+        Default value is "vref".
+
+==================================
+COMMAND output_db -type layerwise_coupling_cap_report:
+==================================
+
+  Options are:
+  ---------------------
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND output_db -type lvs_extracted_view:
+==================================
+
+  Options are:
+  ---------------------
+
+     -ad_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -add_cap_prefix:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -add_explicit_vias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -as_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -cap_component:
+        Argument takes any multivalued [ name:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -cap_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -ccvs_hgain_property_name:
+        Argument takes any string value.
+        Default value is "hgain".
+
+     -ccvs_model_name:
+        Argument takes any multivalued [ cell:STRING view:STRING lib:STRING
+] value.
+        Default value is "ccvs".
+
+     -ccvs_vref_property_name:
+        Argument takes any string value.
+        Default value is "vref".
+
+     -cdl_out_map_directory:
+        Argument takes any string value.
+        Default value is "".
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -device_finger_delimiter:
+        Argument takes any string value.
+        Default value is "@".
+
+     -disable_property_transfer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_cellview_check:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -header_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -hierarchical_extracted_views_directory:
+        Argument takes any string value.
+        Default value is ".".
+
+     -hierarchical_extracted_views_prefix:
+        Argument takes any string value.
+        Default value is "".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -include_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layers:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_length:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_model_by_sub_conductor:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -ind1_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -ind2_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -ind_component:
+        Argument takes any multivalued [ name:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -ind_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -m_factor_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -mutual_ind_component:
+        Argument takes any multivalued [ name:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -mutual_ind_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -nrd_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -nrs_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -output_xy:
+        Argument takes any enumerated [ CANONICAL_CAP PARASITIC_CAP
+CANONICAL_RES PARASITIC_RES DIODE MOS BIPOLAR GENERIC ] value.
+        Default value is "CANONICAL_CAP".
+
+     -pd_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -postprocess_extracted_view:
+        Argument takes any string value.
+        Default value is "".
+
+     -ps_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -replace_square_busbit_delimiter:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -res_component:
+        Argument takes any multivalued [ name:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -res_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -save_fill_shapes:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -sub_node_char:
+        Argument takes any string value.
+        Default value is "#".
+
+     -subtype:
+        Argument takes any enumerated [ STANDARD EXTENDED
+EXTENDED_WITH_FS_LAYERS GENERIC PEARL PATHMILL PRIMETIME CELTICNDC STARN
+COMPATIBLE RV COMPACT ] value.
+        Default value is "GENERIC".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -transfer_net_expression:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -view_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -vs_model_name:
+        Argument takes any multivalued [ cell:STRING view:STRING lib:STRING
+] value.
+        Default value is "vsource".
+
+     -vs_property_name:
+        Argument takes any string value.
+        Default value is "vref".
+
+==================================
+COMMAND output_db -type oa:
+==================================
+
+  Options are:
+  ---------------------
+
+     -add_bulk_terminal:
+        Argument takes any enumerated [ false true limited ] value.
+        Default value is "false".
+
+     -add_cap_prefix:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -add_explicit_vias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -black_box_cell_view:
+        Argument takes any string value.
+        Default value is "".
+
+     -cdl_out_map_directory:
+        Argument takes any string value.
+        Default value is "".
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -device_finger_delimiter:
+        Argument takes any string value.
+        Default value is "@".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_cellview_check:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -hierarchical_extracted_views_directory:
+        Argument takes any string value.
+        Default value is ".".
+
+     -hierarchical_extracted_views_prefix:
+        Argument takes any string value.
+        Default value is "".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -include_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layers:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_color:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_length:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_model_by_sub_conductor:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_temp_coeff:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "false".
+
+     -include_parasitic_res_unit:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -m_factor_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -output_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -output_xy:
+        Argument takes any enumerated [ CANONICAL_CAP PARASITIC_CAP
+CANONICAL_RES PARASITIC_RES DIODE MOS BIPOLAR GENERIC ] value.
+        Default value is "CANONICAL_CAP".
+
+     -postprocess_extracted_view:
+        Argument takes any string value.
+        Default value is "".
+
+     -probe_lvs_nets:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -reduce_i_cards:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -replace_square_busbit_delimiter:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -res_component:
+        Argument takes any multivalued [ name:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -sub_node_char:
+        Argument takes any string value.
+        Default value is "#".
+
+     -subtype:
+        Argument takes any enumerated [ STANDARD EXTENDED
+EXTENDED_WITH_FS_LAYERS GENERIC PEARL PATHMILL PRIMETIME CELTICNDC STARN
+COMPATIBLE RV COMPACT ] value.
+        Default value is "GENERIC".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -transfer_layout_pins:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -view_name:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND output_db -type promoted_feedthru:
+==================================
+
+  Options are:
+  ---------------------
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND output_db -type qbdb:
+==================================
+
+  Options are:
+  ---------------------
+
+     -busbit_delimiter:
+        Argument takes any string value.
+        Default value is "[]".
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -device_finger_delimiter:
+        Argument takes any string value.
+        Default value is "@".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -include_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_color:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_length:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_model_by_sub_conductor:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_unit:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -sub_node_char:
+        Argument takes any string value.
+        Default value is "#".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -view_name:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND output_db -type rcdb:
+==================================
+
+  Options are:
+  ---------------------
+
+     -add_explicit_vias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -disable_subnodes:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layers:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_density_tiles:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_incomplete_nets:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_incomplete_nets_type:
+        Argument takes any enumerated [ no_pin one_pin disconnected_pin
+multiple_partitions floating_resistors ] value.
+        Default value is "no_pin".
+
+     -output_unrouted_nets:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_used_gray_cells:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -promote_incomplete_net_pins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins_conservative:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND output_db -type shape_db:
+==================================
+
+  Options are:
+  ---------------------
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND output_db -type smart_view:
+==================================
+
+  Options are:
+  ---------------------
+
+     -add_bulk_terminal:
+        Argument takes any enumerated [ false true limited ] value.
+        Default value is "false".
+
+     -add_cap_prefix:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -add_explicit_vias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -advanced_property_transfer:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -black_box_cell_view:
+        Argument takes any string value.
+        Default value is "".
+
+     -black_box_cell_view_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -cdl_out_map_directory:
+        Argument takes any string value.
+        Default value is "".
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -device_finger_delimiter:
+        Argument takes any string value.
+        Default value is "@".
+
+     -disable_property_transfer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_cellview_check:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_layout_only_net_prefix:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -hierarchical_extracted_views_directory:
+        Argument takes any string value.
+        Default value is ".".
+
+     -hierarchical_extracted_views_prefix:
+        Argument takes any string value.
+        Default value is "".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -include_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_device_bounding_box:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layers:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_bounding_box:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_color:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_conductor_bounding_box:
+        Argument takes any enumerated [ multiple edge center edge_multiple
+false ] value.
+        Default value is "false".
+
+     -include_parasitic_res_length:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_model_by_sub_conductor:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_temp_coeff:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "false".
+
+     -include_parasitic_res_unit:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_via_bounding_box_by_layer:
+        Argument takes any string value.
+        Default value is "".
+
+     -include_parasitic_res_width:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -m_factor_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -output_multi_value_rc:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -output_xy:
+        Argument takes any enumerated [ CANONICAL_CAP PARASITIC_CAP
+CANONICAL_RES PARASITIC_RES DIODE MOS BIPOLAR GENERIC ] value.
+        Default value is "CANONICAL_CAP".
+
+     -pin_order_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -postprocess_extracted_view:
+        Argument takes any string value.
+        Default value is "".
+
+     -probe_lvs_nets:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -reduce_i_cards:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -replace_square_busbit_delimiter:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -res_component:
+        Argument takes any multivalued [ name:STRING view:STRING lib:STRING
+] value.
+        Default value is "".
+
+     -short_incomplete_net_pins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins_conservative:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins_exclusion:
+        Argument takes any string value.
+        Default value is "".
+
+     -short_incomplete_nets:
+        Argument takes any string value.
+        Default value is "".
+
+     -short_incomplete_nets_exclusion:
+        Argument takes any string value.
+        Default value is "".
+
+     -sub_node_char:
+        Argument takes any string value.
+        Default value is "#".
+
+     -subtype:
+        Argument takes any enumerated [ STANDARD EXTENDED
+EXTENDED_WITH_FS_LAYERS GENERIC PEARL PATHMILL PRIMETIME CELTICNDC STARN
+COMPATIBLE RV COMPACT ] value.
+        Default value is "GENERIC".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -transfer_layout_pins:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -transfer_net_expression:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -view_name:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND output_db -type spef:
+==================================
+
+  Options are:
+  ---------------------
+
+     -add_bulk_terminal:
+        Argument takes any enumerated [ false true limited ] value.
+        Default value is "false".
+
+     -add_cap_prefix:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -add_explicit_vias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -busbit_delimiter:
+        Argument takes any string value.
+        Default value is "[]".
+
+     -cdl_out_map_directory:
+        Argument takes any string value.
+        Default value is "".
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -compressed:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -connectivity_check:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -delete_x:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -device_finger_delimiter:
+        Argument takes any string value.
+        Default value is "@".
+
+     -device_pin_order_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -disable_instances:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -disable_subnodes:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -escape_special_character:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -header_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -include_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layers:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_color:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_length:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_model_by_sub_conductor:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_unit:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -m_factor_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -map_eeq_to_master:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -match_res_cap:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -name_map_start_index:
+        Argument takes any integer value.
+        Default value is "0".
+
+     -output_density_tiles:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_incomplete_nets:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_incomplete_nets_type:
+        Argument takes any enumerated [ no_pin one_pin disconnected_pin
+multiple_partitions floating_resistors ] value.
+        Default value is "no_pin".
+
+     -output_instances_to_file:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_multi_value_rc:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_smallest_res_value:
+        Argument takes any float value.
+        Default value is "0.0001".
+
+     -output_triplet_rc:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_unrouted_nets:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_used_gray_cells:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_xy:
+        Argument takes any enumerated [ CANONICAL_CAP PARASITIC_CAP
+CANONICAL_RES PARASITIC_RES DIODE MOS BIPOLAR GENERIC ] value.
+        Default value is "CANONICAL_CAP".
+
+     -parameter_name:
+        Argument takes any  value.
+        Default value is "".
+
+     -pin_cap_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -pin_delimiter:
+        Argument takes any string value.
+        Default value is ":".
+
+     -pin_order_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -predefined_spef_cells_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -preserve_generic_mos_parameter_case:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -promote_incomplete_net_pins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -reduce_i_cards:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -restore_non_existent_ground_net:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins_conservative:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins_exclusion:
+        Argument takes any string value.
+        Default value is "".
+
+     -short_incomplete_nets:
+        Argument takes any string value.
+        Default value is "".
+
+     -short_incomplete_nets_exclusion:
+        Argument takes any string value.
+        Default value is "".
+
+     -sub_node_char:
+        Argument takes any string value.
+        Default value is "#".
+
+     -subtype:
+        Argument takes any enumerated [ STANDARD EXTENDED
+EXTENDED_WITH_FS_LAYERS GENERIC PEARL PATHMILL PRIMETIME CELTICNDC STARN
+COMPATIBLE RV COMPACT ] value.
+        Default value is "GENERIC".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -units:
+        Argument takes any string value.
+        Default value is "MICRON".
+
+     -use_name_map:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -user_comment:
+        Argument takes any string value.
+        Default value is "".
+
+     -user_defined_file_name:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND output_db -type spice:
+==================================
+
+  Options are:
+  ---------------------
+
+     -add_cap_prefix:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -add_explicit_vias:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -cdl_out_map_directory:
+        Argument takes any string value.
+        Default value is "".
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -compressed:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -device_finger_delimiter:
+        Argument takes any string value.
+        Default value is "@".
+
+     -device_pin_order_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -header_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -hierarchy_delimiter:
+        Argument takes any string value.
+        Default value is "/".
+
+     -include_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layers:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_color:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_length:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -include_parasitic_res_model_by_sub_conductor:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_temp_coeff:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "false".
+
+     -include_parasitic_res_width:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_res_model:
+        Argument takes any enumerated [ true false comment ] value.
+        Default value is "comment".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -m_factor_property_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -output_multi_value_rc:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_self_looped_diodes:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_triplet_rc:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -output_xy:
+        Argument takes any enumerated [ CANONICAL_CAP PARASITIC_CAP
+CANONICAL_RES PARASITIC_RES DIODE MOS BIPOLAR GENERIC ] value.
+        Default value is "CANONICAL_CAP".
+
+     -pin_order_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -postprocess_output_netlist:
+        Argument takes any string value.
+        Default value is "".
+
+     -preserve_generic_mos_parameter_case:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins_conservative:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -short_incomplete_net_pins_exclusion:
+        Argument takes any string value.
+        Default value is "".
+
+     -short_incomplete_nets:
+        Argument takes any string value.
+        Default value is "".
+
+     -short_incomplete_nets_exclusion:
+        Argument takes any string value.
+        Default value is "".
+
+     -sub_node_char:
+        Argument takes any string value.
+        Default value is "#".
+
+     -subtype:
+        Argument takes any enumerated [ STANDARD EXTENDED
+EXTENDED_WITH_FS_LAYERS GENERIC PEARL PATHMILL PRIMETIME CELTICNDC STARN
+COMPATIBLE RV COMPACT ] value.
+        Default value is "GENERIC".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND output_db -type unconnected_pins:
+==================================
+
+  Options are:
+  ---------------------
+
+     -comment_top_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -dump_erosion_info:
+        Argument takes any string value.
+        Default value is "".
+
+     -em_extract:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -force_subcell_pin_orders:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_cap_layer:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_parameters_unscaled:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -include_parasitic_res_width_drawn:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -keep_empty_subckt:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -suppress_empty_subckts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND output_setup:
+==================================
+
+  Options are:
+  ---------------------
+
+     -aux_file_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -cc_scaling_factor:
+        Argument takes any multivalued [ LAYER1:STRING LAYER2:STRING
+SCALE:FLOAT ] value.
+        Default value is "".
+
+     -cc_scaling_factor_by_color:
+        Argument takes any multivalued [ LAYER1:STRING COLOR1:INTEGER
+LAYER2:STRING COLOR2:INTEGER SCALE:FLOAT ] value.
+        Default value is "".
+
+     -cf_table_scaling_factor:
+        Argument takes any multivalued [ LAYER:STRING SCALE:FLOAT ] value.
+        Default value is "".
+
+     -cg_scaling_factor:
+        Argument takes any multivalued [ LAYER:STRING SCALE:FLOAT ] value.
+        Default value is "".
+
+     -cg_scaling_factor_by_color:
+        Argument takes any multivalued [ LAYER:STRING COLOR:INTEGER
+SCALE:FLOAT ] value.
+        Default value is "".
+
+     -compress_temporary_files:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -compressed:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -connectivity_checker_bypass_postprocessing:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -ct_scaling_factor:
+        Argument takes any multivalued [ LAYER:STRING SCALE:FLOAT ] value.
+        Default value is "".
+
+     -ct_scaling_factor_by_color:
+        Argument takes any multivalued [ LAYER:STRING COLOR:INTEGER
+SCALE:FLOAT ] value.
+        Default value is "".
+
+     -delete_output_file:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -directory_name:
+        Argument takes any string value.
+        Default value is ".".
+
+     -enable_connectivity_checker:
+        Argument takes any enumerated [ flat hierarchical false ] value.
+        Default value is "false".
+
+     -enable_ieee_sensitivity:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_shapeserver:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_short_check:
+        Argument takes any enumerated [ none all signal_signal signal_sadp
+signal_fill signal_gray signal_lefgray signal_gdsgray fill_fill fill_gray
+fill_lefgray fill_gdsgray ] value.
+        Default value is "none".
+
+     -exclude_res_model_by_device:
+        Argument takes any string value.
+        Default value is "".
+
+     -file_max_size:
+        Argument takes any integer value.
+        Default value is "9223372036854775807".
+
+     -file_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -floating_net_shape_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -fs_3d_geometry_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -fs_3d_geometry_format:
+        Argument takes any enumerated [ simple_ascii json ] value.
+        Default value is "simple_ascii".
+
+     -fs_layer_decomposition_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -include_cpode_lpe_variables:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -keep_fs_shapes:
+        Argument takes any string value.
+        Default value is "".
+
+     -keep_temporary_files:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -line_length:
+        Argument takes any enumerated [ extended card ] value.
+        Default value is "card".
+
+     -max_message_in_shorts_file:
+        Argument takes any integer value.
+        Default value is "-1".
+
+     -net_name_space:
+        Argument takes any enumerated [ LAYOUT SCHEMATIC ] value.
+        Default value is "LAYOUT".
+
+     -report_multiple_shorts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -res_scaling_factor:
+        Argument takes any multivalued [ LAYER:STRING SCALE:FLOAT ] value.
+        Default value is "".
+
+     -res_scaling_factor_by_color:
+        Argument takes any multivalued [ LAYER:STRING COLOR:INTEGER
+SCALE:FLOAT ] value.
+        Default value is "".
+
+     -res_scaling_variable_by_ICT_layer:
+        Argument takes any multivalued [ LAYER:STRING SCALE:STRING ] value.
+        Default value is "".
+
+     -suppress_ground_net:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -suppress_pg_grayfill_short:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -temporary_directory_name:
+        Argument takes any string value.
+        Default value is ".".
+
+     -unique_qrctemp_name:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -unique_quantustemp_name:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -use_corner_based_filename:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -write_coupled_decoupled_files:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -write_drc_violations:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -write_fs_convergence_file:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -write_incomplete_shorts_nets_file:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -write_metalfill_statistics:
+        Argument takes any enumerated [ true false detailed ] value.
+        Default value is "false".
+
+==================================
+COMMAND parasitic_reduction:
+==================================
+
+  Options are:
+  ---------------------
+
+     -enable_reduction:
+        Argument takes any enumerated [ false true advanced ] value.
+        Default value is "false".
+
+     -exclude_nets_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -max_frequency:
+        Argument takes any float value.
+        Default value is "0.0".
+
+     -mode:
+        Argument takes any enumerated [ default advanced ] value.
+        Default value is "default".
+
+     -reduction_control:
+        Argument takes any float value.
+        Default value is "-1.0".
+
+     -reduction_level:
+        Argument takes any enumerated [ default off ] value.
+        Default value is "default".
+
+     -reduction_report:
+        Argument takes any string value.
+        Default value is "".
+
+     -selection_file:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND process_technology:
+==================================
+
+  Options are:
+  ---------------------
+
+     -combined_layout_scale:
+        Argument takes any float value.
+        Default value is "1.0".
+
+     -EM_technology_corner:
+        Argument takes any string value.
+        Default value is "".
+
+     -EM_technology_library_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -EM_technology_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -EM_WEE_clamping_factor:
+        Argument takes any float value.
+        Default value is "0.7".
+
+     -EM_width_layers:
+        Argument takes any string value.
+        Default value is "".
+
+     -enable_alignment_vias:
+        Argument takes any enumerated [ true false ] value.
+        Default value is "false".
+
+     -enable_ws_cc_scaling:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -enable_ws_r_scaling:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -erosion_block_offset_x:
+        Argument takes any float value.
+        Default value is "0".
+
+     -erosion_block_offset_y:
+        Argument takes any float value.
+        Default value is "0".
+
+     -erosion_block_orientation:
+        Argument takes any enumerated [ R0 R90 R180 R270 MX MX90 MY MY90 ]
+value.
+        Default value is "R0".
+
+     -erosion_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -erosion_file_background_density:
+        Argument takes any float value.
+        Default value is "0.4".
+
+     -extract_diffusion_res:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -fracture_vias_factor:
+        Argument takes any float value.
+        Default value is "1.0".
+
+     -incremental_technology_corner:
+        Argument takes any string value.
+        Default value is "".
+
+     -incremental_technology_directory:
+        Argument takes any string value.
+        Default value is "".
+
+     -incremental_technology_library_file:
+        Argument takes any string value.
+        Default value is "techlib.defs".
+
+     -incremental_technology_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -set_current_direction_by_layer:
+        Argument takes any multivalued [ LAYER:STRING
+CUR_DIR:CURRENT_DIRECTION_TYPE ] value.
+        Default value is "".
+
+     -silicon_density:
+        Argument takes any enumerated [ default advanced ] value.
+        Default value is "default".
+
+     -substrate_technology_directory:
+        Argument takes any string value.
+        Default value is ".".
+
+     -substrate_technology_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -substrate_technology_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -technology_command_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -technology_corner:
+        Argument takes any string value.
+        Default value is "".
+
+     -technology_directory:
+        Argument takes any string value.
+        Default value is "".
+
+     -technology_extview_file_directory:
+        Argument takes any string value.
+        Default value is ".".
+
+     -technology_layer_setup_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -technology_library_cell_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -technology_library_file:
+        Argument takes any string value.
+        Default value is "techlib.defs".
+
+     -technology_lpe_confile:
+        Argument takes any string value.
+        Default value is "".
+
+     -technology_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -technology_qct_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -technology_set_up:
+        Argument takes any string value.
+        Default value is "".
+
+     -temperature:
+        Argument takes any string value.
+        Default value is "25.0".
+
+     -thermal_map_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -tmirc_config_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -tmirc_lib_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -use_tmirc_model:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -wire_edge_enlargement_model:
+        Argument takes any enumerated [ standard advanced ] value.
+        Default value is "standard".
+
+==================================
+COMMAND rc_reduction:
+==================================
+
+  Options are:
+  ---------------------
+
+     -unknown:
+        Argument takes any string value.
+        Default value is "".
+
+==================================
+COMMAND set_env:
+==================================
+
+  Options are:
+  ---------------------
+
+     -name_value:
+        Argument takes any multivalued [ NAME:STRING VALUE:STRING ] value.
+        Default value is "".
+
+==================================
+COMMAND substrate_connection:
+==================================
+
+  Options are:
+  ---------------------
+
+     -automatic_stamping:
+        Argument takes any enumerated [ false true all ] value.
+        Default value is "false".
+
+     -device_list:
+        Argument takes any string value.
+        Default value is "".
+
+     -exclude_bulk_pins:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -exclude_bulk_pins_by_device:
+        Argument takes any string value.
+        Default value is "".
+
+     -prevent_substrate_shorting:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -remove_contact:
+        Argument takes any  value.
+        Default value is "".
+
+     -remove_contact_all_nets:
+        Argument takes any string value.
+        Default value is "".
+
+     -remove_contact_smart:
+        Argument takes any string value.
+        Default value is "".
+
+     -stamping_by_device:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -stamping_by_net:
+        Argument takes any boolean value.
+        Default value is "true".
+
+     -substrate_shorting_by_device:
+        Argument takes any string value.
+        Default value is "".
+
+     -substrate_shorting_by_model:
+        Argument takes any string value.
+        Default value is "".
+
+     -substrate_stamping_off:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND substrate_extract:
+==================================
+
+  Options are:
+  ---------------------
+
+     -backside_capacitive_connection:
+        Argument takes any float value.
+        Default value is "0".
+
+     -backside_connection:
+        Argument takes any enumerated [ connected grounded none ] value.
+        Default value is "none".
+
+     -backside_node_name:
+        Argument takes any string value.
+        Default value is "".
+
+     -device_bounding_box_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -die_thickness:
+        Argument takes any float value.
+        Default value is "0".
+
+     -digital_noise_model_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -extract_under_contacts:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -extract_under_devices:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -grid_control:
+        Argument takes any string value.
+        Default value is "Default".
+
+     -import_netlist:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -junction_model:
+        Argument takes any enumerated [ c d ] value.
+        Default value is "c".
+
+     -merge_device_bulk_size:
+        Argument takes any float value.
+        Default value is "0.0".
+
+     -only_generate_sav:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -quantus_substrate_model_high_impedance:
+        Argument takes any boolean value.
+        Default value is "false".
+
+     -reduction:
+        Argument takes any enumerated [ default off fast conservative
+realizable ] value.
+        Default value is "default".
+
+     -reduction_accuracy_level:
+        Argument takes any integer value.
+        Default value is "0".
+
+     -sav_boundary_box_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -scale_factor:
+        Argument takes any float value.
+        Default value is "1".
+
+     -substrate_profile:
+        Argument takes any string value.
+        Default value is "".
+
+     -substrate_well_voltage_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -tie_bounding_box_file:
+        Argument takes any string value.
+        Default value is "".
+
+     -use_high_accuracy:
+        Argument takes any boolean value.
+        Default value is "false".
+
+==================================
+COMMAND system_setup:
+==================================
+
+  Options are:
+  ---------------------
+
+     -io_retry_count:
+        Argument takes any integer value.
+        Default value is "10".
+
+     -io_retry_wait_time_milliseconds:
+        Argument takes any integer value.
+        Default value is "100".
+
+Ending at 2026-May-04 20:36:11 (2026-May-05 03:36:11 GMT).
+  Executed by:           cs199-akc
+  Execution host:        eda-1.EECS.Berkeley.EDU
+  Run duration:          00:00:00 CPU time, 00:00:00 clock time
+  Memory used:           210M
+  Warning messages:      0
+  Error messages:        0
+
+Exit code 0.
+Cadence Quantus Extraction exited successfully.

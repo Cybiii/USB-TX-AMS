@@ -1,0 +1,61 @@
+// FS USB2 TX testbench - standalone spectre netlist
+// Exercises two sky130_fd_io__top_gpiov2 instances configured as
+// 3.3V push-pull drivers (DM[2:0]=3'b110), driven by VPO/VMO/OEB.
+
+simulator lang=spectre
+global 0
+
+// ---- behavioral model of gpiov2 (must match port order in veriloga.va) ----
+ahdl_include "/scratch/cs199-akc/virtuoso/sky130_fd_io/sky130_fd_io__top_gpiov2/veriloga/veriloga.va"
+
+// ---- supplies ----
+V_VDDIO (VDDIO 0) vsource type=dc dc=3.3
+V_VDD18 (vdd    0) vsource type=dc dc=1.8
+
+// ---- stimuli ----
+// VPO/VMO toggle anti-phase: 200 ns J, 200 ns K, repeat
+V_VPO (VPO 0) vsource type=pulse val0=0 val1=1.8 period=400n width=200n \
+                                rise=1n fall=1n delay=0
+V_VMO (VMO 0) vsource type=pulse val0=0 val1=1.8 period=400n width=200n \
+                                rise=1n fall=1n delay=200n
+
+// OEB drives 0 (active) for 0..3us, then 1 (hi-Z) for 3..4us
+V_OEB (OEB 0) vsource type=pulse val0=0 val1=1.8 period=10u width=1u \
+                                rise=1n fall=1n delay=3u
+
+// ---- bus load (USB2 FS spec: ~50 pF on each line) ----
+C_DP (DP 0) capacitor c=50p
+C_DM (DM 0) capacitor c=50p
+
+// (optional) FS-attach pull-up: 1.5k from DP to VDDIO
+// R_PU (DP VDDIO) resistor r=1.5k
+
+// ---- DP driver instance ----
+I_DP (DP VPO OEB \
+      0 vdd vdd \
+      vdd vdd 0 \
+      vdd vdd 0 \
+      vdd vdd VDDIO VDDIO VDDIO \
+      0 0 0 0 VDDIO) sky130_fd_io__top_gpiov2
+
+// ---- DM driver instance ----
+I_DM (DM VMO OEB \
+      0 vdd vdd \
+      vdd vdd 0 \
+      vdd vdd 0 \
+      vdd vdd VDDIO VDDIO VDDIO \
+      0 0 0 0 VDDIO) sky130_fd_io__top_gpiov2
+
+// Port order (per veriloga.va):
+//   PAD OUT OE_N  DM0 DM1 DM2  HLD_H_N INP_DIS SLOW
+//   ENABLE_H ENABLE_VDDIO ENABLE_INP_H
+//   VCCD VCCHIB VDDA VDDIO VDDIO_Q  VSSA VSSD VSSIO VSSIO_Q VSWITCH
+// DM[2:0] = 3'b110  -> DM2=1 DM1=1 DM0=0  -> strong push-pull mode
+
+// ---- analyses ----
+tran tran stop=4u maxstep=1n write="spectre.ic" writefinal="spectre.fc"
+saveOptions options save=allpub
+
+// ---- options ----
+simulatorOptions options reltol=1e-3 vabstol=1e-6 iabstol=1e-12 \
+                         temp=27 tnom=27 gmin=1e-12

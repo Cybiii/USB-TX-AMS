@@ -1,0 +1,43 @@
+`include "constants.vams"
+`include "disciplines.vams"
+
+module sky130_fd_io__top_gpiov2 (PAD, OUT, OE_N,
+  DM0, DM1, DM2,
+  HLD_H_N, INP_DIS, SLOW,
+  ENABLE_H, ENABLE_VDDIO, ENABLE_INP_H,
+  VCCD, VCCHIB, VDDA, VDDIO, VDDIO_Q,
+  VSSA, VSSD, VSSIO, VSSIO_Q, VSWITCH);
+
+  inout PAD, OUT, OE_N;
+  electrical PAD, OUT, OE_N;
+
+  inout DM0, DM1, DM2;
+  electrical DM0, DM1, DM2;
+
+  inout HLD_H_N, INP_DIS, SLOW;
+  electrical HLD_H_N, INP_DIS, SLOW;
+
+  inout ENABLE_H, ENABLE_VDDIO, ENABLE_INP_H;
+  electrical ENABLE_H, ENABLE_VDDIO, ENABLE_INP_H;
+
+  inout VCCD, VCCHIB, VDDA, VDDIO, VDDIO_Q;
+  electrical VCCD, VCCHIB, VDDA, VDDIO, VDDIO_Q;
+
+  inout VSSA, VSSD, VSSIO, VSSIO_Q, VSWITCH;
+  electrical VSSA, VSSD, VSSIO, VSSIO_Q, VSWITCH;
+
+  parameter real vlogic_threshold = 0.9;
+  parameter real ron              = 45.0;
+  parameter real roff             = 1e9;
+  parameter real ttrans           = 2e-9;
+
+  real vout, gout, en;
+
+  analog begin
+    en   = (V(OE_N) < vlogic_threshold) ? 1.0 : 0.0;
+    vout = (V(OUT)  > vlogic_threshold) ? V(VDDIO) : V(VSSIO);
+    gout = en/ron + (1.0-en)/roff;
+    I(PAD, VSSIO) <+ gout * (V(PAD, VSSIO) - transition(vout, 0, ttrans, ttrans));
+  end
+
+endmodule

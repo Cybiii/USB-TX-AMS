@@ -1,0 +1,15 @@
+# This Pegasus GUI File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to Pegasus GUI Tools malfunction.
+# 
+"Run Directory" internal none /scratch/cs199-akc/virtuoso/pegasus_drc
+"Current Directory" internal none /scratch/cs199-akc/virtuoso
+"Cadence Directory" internal none /scratch/cs199-akc/virtuoso/.cadence/
+"Job Signature" internal none IPVS_1777806420_2458643
+"Pegasus Job Mode" internal none drc
+"GUI Flow" internal none virtuoso6
+"GUI Preset" internal none /scratch/cs199-akc/virtuoso/pegasus_drc/.preset.autosave
+"Pegasus Version" internal none 22.14-s007
+"Binary Name" internal none pegasusgui
+"Pegasus Build Date" internal none "Tue Jan 31 16:35:56 PST 2023"
+"Pegasus Job Time" internal none 1777806424

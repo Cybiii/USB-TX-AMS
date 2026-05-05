@@ -1,0 +1,23 @@
+===================
+Spice In Log File
+===================
+Parameter file: /tmp/spiceInPqa8807
+Import Parameters:
+	Netlist file name: /home/ff/eecs251b/sky130/sky130A/libs.ref/sky130_fd_io/cdl/sky130_ef_io.cdl
+	Output library name: sky130_fd_io
+	Output View Type: schematic
+	Schematic view name: schematic
+	Netlist view name: netlist_tmp
+	Reference Library List: sky130_fd_io sky130_fd_pr_main analogLib basic sky130_fd_io 
+	Device-mapping not enabled.
+	Master Cell for Ground: gnd
+	Schematic Generation parameter file: /tmp/schOpts_spiceInPqa8807
+	Simulator: spectre
+	Output Simulator: spectre
+	paramCaseValue: default
+	Parser: ASSURA
+	Language: CDL
+WARNING (SPICEIN-99): 'Import Subcircuit List' is not found in the specification, hence setting it to
+default empty value and importing all sub-circuits in the netlist.
+ERROR (SPICEIN-102): Spice In failed to parse the cdl netlist file '/home/ff/eecs251b/sky130/sky130A/libs.ref/sky130_fd_io/cdl/sky130_ef_io.cdl'. You may read log file 'lvsrpt.wrn'
+for details.

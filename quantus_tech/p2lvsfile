@@ -1,0 +1,17 @@
+pro_layer=FOX  ext_layer=nwell,pwell ;
+pro_layer=diff  ext_layer=nSourceDrain,ntap,isolated_tap,pSourceDrain,ptap,HV_source_drain,pp_term,np_term ;
+pro_layer=li  ext_layer=li1  sheet_res=12.8 ;
+pro_layer=metal1  ext_layer=met1  sheet_res=0.125 ;
+pro_layer=metal2  ext_layer=met2  sheet_res=0.125 ;
+pro_layer=metal3  ext_layer=met3  sheet_res=0.047 ;
+pro_layer=metal4  ext_layer=met4  sheet_res=0.047 ;
+pro_layer=metal5  ext_layer=met5  sheet_res=0.029 ;
+pro_layer=poly  ext_layer=poly,HV_poly,gate,nfet,pfet,hvtpfet,lvtnfet,lvtpfet,HV_FET_gate  marker_mos_gate  sheet_res=48.2,48.2,48.2,48.2,48.2,48.2,48.2,48.2,48.2 ;
+ext_cont=poly_licon1 res=15  pro_cont=licon  top_layer=li bottom_layer=poly ;
+ext_cont=licon1 res=15  pro_cont=licon_diff  top_layer=li bottom_layer=diff ;
+ext_cont=mcon res=152  pro_cont=mcon ;
+ext_cont=via res=4.5  pro_cont=via1 ;
+ext_cont=via2 res=3.41  pro_cont=via2 ;
+ext_cont=via3 res=3.41  pro_cont=via3 ;
+ext_cont=via4 res=0.38  pro_cont=via4 ;
+delete_layer=isolated_tap;

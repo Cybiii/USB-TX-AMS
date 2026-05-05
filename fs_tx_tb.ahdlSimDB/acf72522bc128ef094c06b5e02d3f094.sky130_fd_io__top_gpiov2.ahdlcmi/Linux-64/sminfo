@@ -1,0 +1,9 @@
+30442304
+246771
+sky130_fd_io__top_gpiov2_DcFuncDerLoad.c 0 10405
+sky130_fd_io__top_gpiov2_DcFuncLoad.c 10405 8804
+sky130_fd_io__top_gpiov2_OpPointCalc.c 19209 9259
+sky130_fd_io__top_gpiov2_TranFuncDerLoad.c 28468 10409
+sky130_fd_io__top_gpiov2_TranFuncLoad.c 38877 8808
+sky130_fd_io__top_gpiov2_cmi_c.c 47685 151759
+sky130_fd_io__top_gpiov2_func.c 199444 39135
